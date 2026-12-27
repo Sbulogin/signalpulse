@@ -6,6 +6,33 @@
     <meta name="description" content="A daily, actionable feed of companies signaling hiring and buying intent.">
     <title>SignalPulse.b2b — Daily Hiring & Buying Intent</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script type="text/javascript">
+  Paddle.Initialize({
+    token: 'live_d301e25aefcb37fbca1f3638319',
+    eventCallback: function(data) {
+      if (data.name === 'checkout.completed') {
+        alert('Payment successful! Welcome to SignalPulse B2B.');
+      }
+    }
+  });
+
+  function openSignalPulseCheckout() {
+    Paddle.Checkout.open({
+      items: [
+        {
+          priceId: 'pri_01mawp62ghtr9wkzg9kxtyr4gp',
+          quantity: 1
+        }
+      ],
+      settings: {
+        displayMode: 'overlay',
+        theme: 'dark',
+        locale: 'en'
+      }
+    });
+  }
+</script>
   </head>
   <body class="bg-slate-950 text-slate-100 antialiased">
     <header class="mx-auto flex max-w-7xl items-center justify-between px-6 py-6">
@@ -89,8 +116,8 @@
             <li><span class="mr-2 text-emerald-400">✓</span>Searchable, category-filtered subscriber portal</li>
             <li><span class="mr-2 text-emerald-400">✓</span>Downloadable CSV and outreach pitch angles</li>
           </ul>
-          <a href="#YOUR_CHECKOUT_LINK" class="mt-8 block rounded-lg bg-emerald-400 px-5 py-3 font-semibold text-slate-950 transition hover:bg-emerald-300">Subscribe for $49/month</a>
-          <p class="mt-4 text-xs text-slate-500">Replace the checkout link with your payment page.</p>
+                    <button type="button" onclick="openSignalPulseCheckout()" class="mt-8 block w-full cursor-pointer rounded-lg bg-emerald-400 px-5 py-3 font-semibold text-slate-950 transition hover:bg-emerald-300">Subscribe for $49/month</button>
+          <p class="mt-4 text-xs text-slate-500">Secure checkout powered by Paddle.</p>
         </div>
       </section>
     </main>
