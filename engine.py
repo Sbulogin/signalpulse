@@ -5,40 +5,62 @@ import os
 import urllib.request
 import xml.etree.ElementTree as ET
 
-
 REMOTEOK_URL = "https://remoteok.com/api"
-WEWORKREMOTELY_URL = "https://weworkremotely.com/remote-jobs.rss"
+WEWORKREMOTELY_URL = "https://weworkremotely.com/categories/remote-programming-jobs.rss"
 OUTPUT_DIR = os.path.join("public", "data")
-FIELDS = ["detected", "company", "role", "category", "tags", "url", "pitch"]
+FIELDS = ["detected", "company", "role", "track", "tags", "url", "briefing_note"]
 TODAY = datetime.date.today().isoformat()
 
 CATEGORIES = {
     "Engineering & AI": (
-        "engineer", "engineering", "developer", "software", "backend",
-        "frontend", "full stack", "devops", "data", "machine learning",
-        "artificial intelligence", " ai ", "security", "qa ", "quality assurance",
-        "architect", "infrastructure",
+        "engineer",
+        "engineering",
+        "developer",
+        "frontend",
+        "backend",
+        "full stack",
+        "devops",
+        "artificial intelligence",
+        " ai ",
+        "architect",
+        "infrastructure",
     ),
     "Design & Creative": (
-        "design", "designer", "creative", "ux", "ui ", "product designer",
-        "illustrat", "animat", "graphic", "visual",
+        "design",
+        "designer",
+        "creative",
+        "ui",
+        "ux",
+        "illustrat",
+        "animat",
+        "graphic",
+        "product designer",
     ),
-    "Growth & Sales": (
-        "growth", "sales", "marketing", "account executive", "business development",
-        "demand generation", "partnership", "revenue",
+    "Operations": (
+        "operation",
+        "ops",
+        "project man",
+        "customer success",
+        "recruit",
+        "analyst",
+        "chief of staff",
+        "logistics",
+        "workflow",
     ),
-    "Product & Operations": (
-        "product", "operation", "project manager", "program manager", "support",
-        "customer success", "recruit", "human resources", " hr ", "finance",
-        "analyst", "chief of staff",
+    "Product": (
+        "product",
+        "growth",
+        "marketing",
+        "partnership",
+        "analytics",
     ),
 }
 
-PITCH_ANGLES = {
-    "Engineering & AI": "Offer a faster path from technical hiring needs to qualified engineering talent.",
-    "Design & Creative": "Show how to reach proven creative talent before the next launch deadline.",
-    "Growth & Sales": "Connect their growth plans with a steady pipeline of sales and marketing talent.",
-    "Product & Operations": "Help their team find the operators who can keep product delivery moving.",
+BRIEFING_NOTES = {
+    "Engineering & AI": "Public posting indicates technical team expansion and infrastructure work.",
+    "Design & Creative": "Public listing points to interface, brand, or creative system updates.",
+    "Operations": "Public role reflects workflow, reporting, or regional operational investment.",
+    "Product": "Public opening signals roadmap, adoption, or market-research priorities.",
 }
 
 
@@ -47,26 +69,26 @@ def fetch(url, accept):
         url,
         headers={
             "Accept": accept,
-            "User-Agent": "SignalPulseFeed/1.0 (+https://github.com/Sbulogin/signalpulse)",
+            "User-Agent": "SignalPulseFeed/1.0 (+https://signalpulse-sigma-pink.vercel.app)",
         },
     )
-    with urllib.request.urlopen(request, timeout=30) as response:
+    with urllib.request.urlopen(request, timeout=20) as response:
         return response.read()
 
 
 def clean(value):
-    return " ".join(str(value or "").split()).strip()
+    return " ".join(str(value or "").split())
 
 
-def classify(role):
-    title = " " + clean(role).casefold() + " "
-    for category, keywords in CATEGORIES.items():
-        if any(keyword in title for keyword in keywords):
-            return category
-    return "Product & Operations"
+def classify_track(role, tags=""):
+    haystack = f" {clean(role).casefold()} {clean(tags).casefold()} "
+    for track, keywords in CATEGORIES.items():
+        if any(keyword in haystack for keyword in keywords):
+            return track
+    return "Operations"
 
 
-def make_lead(company, role, tags, url):
+def make_briefing(company, role, tags, url):
     company = clean(company)
     role = clean(role)
     url = clean(url)
@@ -74,53 +96,58 @@ def make_lead(company, role, tags, url):
         return None
 
     tag_list = []
-    for tag in tags:
-        tag = clean(tag)
-        if tag and tag.casefold() not in {existing.casefold() for existing in tag_list}:
-            tag_list.append(tag)
+    seen_tags = set()
+    for tag in tags or []:
+        cleaned_tag = clean(tag)
+        key = cleaned_tag.casefold()
+        if cleaned_tag and key not in seen_tags:
+            seen_tags.add(key)
+            tag_list.append(cleaned_tag)
 
-    category = classify(role)
+    track = classify_track(role, " ".join(tag_list))
+    note = f"{company} listed {role} ({track}). {BRIEFING_NOTES[track]}"
+
     return {
         "detected": TODAY,
         "company": company,
         "role": role,
-        "category": category,
+        "track": track,
         "tags": ", ".join(tag_list),
         "url": url,
-        "pitch": PITCH_ANGLES[category],
+        "briefing_note": note,
     }
 
 
-def remoteok_leads(payload):
-    jobs = json.loads(payload.decode("utf-8"))
+def remoteok_briefings(payload):
+    jobs = json.loads(payload.decode("utf-8", errors="replace"))
     if not isinstance(jobs, list):
-        raise ValueError("Remote OK returned an unexpected JSON payload.")
+        raise ValueError("Remote OK returned unexpected payload")
 
-    leads = []
+    items = []
     for job in jobs[1:]:
         if not isinstance(job, dict):
             continue
-        lead = make_lead(
+        item = make_briefing(
             job.get("company"),
-            job.get("position"),
+            job.get("position") or job.get("role"),
             job.get("tags") or [],
             job.get("url"),
         )
-        if lead:
-            leads.append(lead)
-    return leads
+        if item:
+            items.append(item)
+    return items
 
 
-def weworkremotely_leads(payload):
+def weworkremotely_briefings(payload):
     root = ET.fromstring(payload)
-    leads = []
-    for item in root.iter():
-        if item.tag.rsplit("}", 1)[-1] != "item":
+    items = []
+    for elem in root.iter():
+        if elem.tag.rsplit("}", 1)[-1] != "item":
             continue
 
         fields = {}
         categories = []
-        for child in item:
+        for child in elem:
             name = child.tag.rsplit("}", 1)[-1]
             text = clean(child.text)
             if name == "category" and text:
@@ -132,61 +159,71 @@ def weworkremotely_leads(payload):
         if ":" not in title:
             continue
         company, role = title.split(":", 1)
-        lead = make_lead(company, role, categories, fields.get("link", ""))
-        if lead:
-            leads.append(lead)
-    return leads
+        item = make_briefing(company, role, categories, fields.get("link"))
+        if item:
+            items.append(item)
+    return items
 
 
-def deduplicate(leads):
+def deduplicate(items):
     unique = []
     seen = set()
-    for lead in leads:
-        key = (lead["company"].casefold(), lead["role"].casefold())
+    for item in items:
+        key = (item["company"].casefold(), item["role"].casefold(), item["url"])
         if key not in seen:
             seen.add(key)
-            unique.append(lead)
+            unique.append(item)
     return unique
 
 
-def write_outputs(leads):
+def write_outputs(items):
     os.makedirs(OUTPUT_DIR, exist_ok=True)
-    with open(os.path.join(OUTPUT_DIR, "feed.csv"), "w", encoding="utf-8", newline="") as output:
+
+    csv_path = os.path.join(OUTPUT_DIR, "feed.csv")
+    with open(csv_path, "w", newline="", encoding="utf-8") as output:
         writer = csv.DictWriter(output, fieldnames=FIELDS)
         writer.writeheader()
-        writer.writerows(leads)
+        writer.writerows(items)
 
-    feed = {"updated": TODAY, "total": len(leads), "leads": leads}
-    with open(os.path.join(OUTPUT_DIR, "feed.json"), "w", encoding="utf-8") as output:
+    feed = {
+        "updated": TODAY,
+        "mode": "public_account_and_market_briefings",
+        "total": len(items),
+        "items": items,
+    }
+    json_path = os.path.join(OUTPUT_DIR, "feed.json")
+    with open(json_path, "w", encoding="utf-8") as output:
         json.dump(feed, output, ensure_ascii=False, indent=2)
         output.write("\n")
 
     companies = []
-    for lead in leads:
-        if lead["company"] not in companies:
-            companies.append(lead["company"])
+    for item in items:
+        if item["company"] not in companies:
+            companies.append(item["company"])
         if len(companies) == 4:
             break
 
     if companies:
         teaser = (
-            f"Today's SignalPulse: {len(leads)} fresh hiring signals from "
-            f"{', '.join(companies)}. Find the teams building, designing, and growing "
-            "their next big thing. #Hiring #B2B"
+            f"Daily Public Hiring & Market Briefing: {len(items)} public listings "
+            f"across {', '.join(companies)} for internal research."
         )
     else:
-        teaser = "Today's SignalPulse is refreshing. Check back soon for fresh hiring signals. #Hiring #B2B"
+        teaser = "Daily Public Hiring & Market Briefing is refreshing public listings."
 
-    with open("daily_teaser.txt", "w", encoding="utf-8") as output:
+    teaser_path = os.path.join(OUTPUT_DIR, "daily_teaser.txt")
+    with open(teaser_path, "w", encoding="utf-8") as output:
         output.write(teaser + "\n")
 
 
 def main():
-    remoteok = fetch(REMOTEOK_URL, "application/json")
-    weworkremotely = fetch(WEWORKREMOTELY_URL, "application/rss+xml, application/xml, text/xml")
-    leads = deduplicate(remoteok_leads(remoteok) + weworkremotely_leads(weworkremotely))
-    write_outputs(leads)
-    print(f"Wrote {len(leads)} unique leads for {TODAY}.")
+    remoteok_payload = fetch(REMOTEOK_URL, "application/json")
+    wwr_payload = fetch(WEWORKREMOTELY_URL, "application/rss+xml, application/xml, text/xml")
+    items = deduplicate(
+        remoteok_briefings(remoteok_payload) + weworkremotely_briefings(wwr_payload)
+    )
+    write_outputs(items)
+    print(f"Wrote {len(items)} unique briefings")
 
 
 if __name__ == "__main__":
