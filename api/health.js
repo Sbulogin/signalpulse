@@ -5,7 +5,7 @@ module.exports = function handler(req, res) {
   const checks = {
     supabaseUrl: Boolean(process.env.SUPABASE_URL),
     supabasePublishableKey: Boolean(process.env.SUPABASE_PUBLISHABLE_KEY),
-    supabaseServiceRoleKey: Boolean(process.env.SUPABASE_SERVICE_ROLE_KEY),
+    supabaseSecretKey: Boolean(process.env.SUPABASE_SECRET_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY),
     paddleClientToken: Boolean(process.env.PADDLE_CLIENT_TOKEN),
     paddlePriceId: Boolean(process.env.PADDLE_PRICE_ID),
     paddleEnvironment: !process.env.PADDLE_ENVIRONMENT || ["production", "sandbox"].includes(process.env.PADDLE_ENVIRONMENT),
