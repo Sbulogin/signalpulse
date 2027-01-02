@@ -29,7 +29,7 @@ async function handler(req, res) {
 
     const existingRows = await dbRequest(
       "subscriptions?select=user_id,customer_id,price_id,product_id,last_event_at&subscription_id=eq." +
-      encodeURIComponent(subscriptionId) + "&limit=1"
+      encodeURIComponent(subscriptionId) + "&paddle_environment=eq." + (process.env.PADDLE_ENVIRONMENT === "sandbox" ? "sandbox" : "production") + "&limit=1"
     );
     const existing = Array.isArray(existingRows) ? existingRows[0] : null;
     const customData = data.custom_data || {};
