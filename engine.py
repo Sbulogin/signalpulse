@@ -23,7 +23,7 @@ CATEGORIES = {
     ),
     "Product": (
         r"\b(product manager|product owner|product management|growth manager|"
-        r"product operations|product marketing)\b",
+        r"product operations|product marketing|marketing)\b",
     ),
     "Operations": (
         r"\b(operations|ops|project manager|customer success|recruiter|recruiting|"
