@@ -1,30 +1,28 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const crypto = require("node:crypto");
-const { verifyPaddleSignature, hasPaidAccess } = require("../lib/security");
+const { verifyPaddleSignature, createCheckoutToken, verifyCheckoutToken, hasPaidAccess } = require("../lib/security");
 
 test("accepts a valid Paddle signature", () => {
-  const raw = '{"event_id":"evt_123"}';
-  const secret = "test-secret";
-  const ts = 1800000000;
+  const raw = '{"event_id":"evt_123"}', secret = "test-secret", ts = 1800000000;
   const h1 = crypto.createHmac("sha256", secret).update(ts + ":" + raw).digest("hex");
   assert.equal(verifyPaddleSignature(raw, "ts=" + ts + ";h1=" + h1, secret, ts), true);
 });
 
 test("rejects an invalid or stale Paddle signature", () => {
-  const raw = '{"event_id":"evt_123"}';
-  const secret = "test-secret";
-  const ts = 1800000000;
+  const raw = '{"event_id":"evt_123"}', secret = "test-secret", ts = 1800000000;
   const h1 = crypto.createHmac("sha256", secret).update(ts + ":" + raw).digest("hex");
   assert.equal(verifyPaddleSignature(raw, "ts=" + ts + ";h1=" + h1, secret, ts + 301), false);
   assert.equal(verifyPaddleSignature(raw, "ts=" + ts + ";h1=" + "0".repeat(64), secret, ts), false);
 });
 
-test("only entitled subscription states receive access", () => {
-  assert.equal(hasPaidAccess("active"), true);
-  assert.equal(hasPaidAccess("trialing"), true);
-  assert.equal(hasPaidAccess("past_due"), true);
-  assert.equal(hasPaidAccess("canceled"), false);
-  assert.equal(hasPaidAccess("paused"), false);
-  assert.equal(hasPaidAccess("unknown"), false);
+test("checkout account mapping cannot be forged for another user", () => {
+  const signature = createCheckoutToken("user-123", "strong-secret");
+  assert.equal(verifyCheckoutToken("user-123", signature, "strong-secret"), true);
+  assert.equal(verifyCheckoutToken("user-456", signature, "strong-secret"), false);
+});
+
+test("only active, trialing and past_due subscriptions receive access", () => {
+  for (const status of ["active", "trialing", "past_due"]) assert.equal(hasPaidAccess(status), true);
+  for (const status of ["canceled", "paused", "unknown", ""]) assert.equal(hasPaidAccess(status), false);
 });
