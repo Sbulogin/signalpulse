@@ -143,10 +143,11 @@
       if(!currentUser)throw new Error("Sign in before subscribing.");
       if(!paddleReady)throw new Error("Secure checkout is not available yet. Please try again shortly.");
       message("paywall-message","Opening secure Paddle checkout…");
+      var context=await api("/api/checkout-context",{method:"POST",body:"{}"});
       window.Paddle.Checkout.open({
         items:[{priceId:config.paddlePriceId,quantity:1}],
         customer:{email:currentUser.user.email},
-        customData:{supabase_user_id:currentUser.user.id},
+        customData:context.customData,
         settings:{displayMode:"overlay",theme:"dark",locale:"en"}
       });
     }catch(error){message("paywall-message",error.message);}
