@@ -11,14 +11,15 @@ module.exports = async function handler(req, res) {
 
     const rows = await dbRequest(
       "subscriptions?select=subscription_id,customer_id,status,user_id&user_id=eq." +
-      encodeURIComponent(user.id) + "&order=updated_at.desc&limit=10"
+      encodeURIComponent(user.id) + "&paddle_environment=eq." + (process.env.PADDLE_ENVIRONMENT === "sandbox" ? "sandbox" : "production") + "&order=updated_at.desc&limit=10"
     );
     const subscription = Array.isArray(rows) ? rows.find((row) => hasPaidAccess(row.status) && row.customer_id) : null;
     if (!subscription) return json(res, 404, { error: "No active subscription was found for this account." });
 
     const apiKey = process.env.PADDLE_API_KEY || "";
     if (!apiKey) return json(res, 503, { error: "Paddle customer management is not configured yet." });
-    const response = await fetch("https://api.paddle.com/customers/" + encodeURIComponent(subscription.customer_id) + "/portal-sessions", {
+    const paddleBase = process.env.PADDLE_ENVIRONMENT === "sandbox" ? "https://sandbox-api.paddle.com" : "https://api.paddle.com";
+    const response = await fetch(paddleBase + "/customers/" + encodeURIComponent(subscription.customer_id) + "/portal-sessions", {
       method: "POST",
       headers: { Authorization: "Bearer " + apiKey, "Content-Type": "application/json" },
       body: JSON.stringify({ subscription_ids: [subscription.subscription_id] })
