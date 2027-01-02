@@ -56,6 +56,7 @@ async function handler(req, res) {
     const row = {
       user_id: userId,
       subscription_id: subscriptionId,
+      paddle_environment: process.env.PADDLE_ENVIRONMENT === "sandbox" ? "sandbox" : "production",
       customer_id: data.customer_id || (existing && existing.customer_id) || null,
       status: data.status || "unknown",
       price_id: firstPrice.id || (existing && existing.price_id) || null,
