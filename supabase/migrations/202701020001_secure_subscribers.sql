@@ -18,9 +18,8 @@ create index if not exists briefings_detected_idx on public.briefings (detected 
 create index if not exists briefings_track_idx on public.briefings (track);
 
 create table if not exists public.subscriptions (
-  id bigint generated always as identity primary key,
+  subscription_id text primary key,
   user_id uuid not null references auth.users(id) on delete cascade,
-  subscription_id text not null unique,
   customer_id text,
   status text not null,
   price_id text,
@@ -49,10 +48,12 @@ alter table public.paddle_webhook_events enable row level security;
 revoke all on public.briefings from anon, authenticated;
 revoke all on public.subscriptions from anon, authenticated;
 revoke all on public.paddle_webhook_events from anon, authenticated;
+grant usage on schema public to service_role;
 grant all on public.briefings to service_role;
 grant all on public.subscriptions to service_role;
 grant all on public.paddle_webhook_events to service_role;
 
+-- Daily feed replacement is atomic and callable only with the service role.
 create or replace function public.replace_briefings(p_items jsonb)
 returns void
 language plpgsql
@@ -80,3 +81,43 @@ $$;
 
 revoke all on function public.replace_briefings(jsonb) from public, anon, authenticated;
 grant execute on function public.replace_briefings(jsonb) to service_role;
+
+-- Subscription writes are atomic and ignore out-of-order Paddle events.
+create or replace function public.apply_paddle_subscription(p_subscription jsonb)
+returns void
+language plpgsql
+security definer
+set search_path = public
+as $$
+begin
+  insert into public.subscriptions (
+    subscription_id, user_id, customer_id, status, price_id, product_id,
+    current_period_end, scheduled_change, last_event_at, updated_at
+  ) values (
+    p_subscription->>'subscription_id',
+    (p_subscription->>'user_id')::uuid,
+    p_subscription->>'customer_id',
+    p_subscription->>'status',
+    p_subscription->>'price_id',
+    p_subscription->>'product_id',
+    nullif(p_subscription->>'current_period_end', '')::timestamptz,
+    p_subscription->'scheduled_change',
+    (p_subscription->>'last_event_at')::timestamptz,
+    coalesce(nullif(p_subscription->>'updated_at', '')::timestamptz, now())
+  )
+  on conflict (subscription_id) do update set
+    user_id = excluded.user_id,
+    customer_id = excluded.customer_id,
+    status = excluded.status,
+    price_id = excluded.price_id,
+    product_id = excluded.product_id,
+    current_period_end = excluded.current_period_end,
+    scheduled_change = excluded.scheduled_change,
+    last_event_at = excluded.last_event_at,
+    updated_at = excluded.updated_at
+  where public.subscriptions.last_event_at <= excluded.last_event_at;
+end;
+$$;
+
+revoke all on function public.apply_paddle_subscription(jsonb) from public, anon, authenticated;
+grant execute on function public.apply_paddle_subscription(jsonb) to service_role;
