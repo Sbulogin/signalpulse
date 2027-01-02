@@ -146,14 +146,13 @@ def publish_to_supabase(items):
         record = dict(item)
         record["id"] = hashlib.sha256(item["url"].encode("utf-8")).hexdigest()
         records.append(record)
+    headers = {"apikey": key, "Content-Type": "application/json"}
+    if not key.startswith("sb_secret_"):
+        headers["Authorization"] = "Bearer " + key
     request = urllib.request.Request(
         base + "/rest/v1/rpc/replace_briefings",
         data=json.dumps({"p_items": records}).encode("utf-8"),
-        headers={
-            "apikey": key,
-            "Authorization": "Bearer " + key,
-            "Content-Type": "application/json",
-        },
+        headers=headers,
         method="POST",
     )
     try:
