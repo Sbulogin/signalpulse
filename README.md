@@ -24,7 +24,7 @@ Project URL currently associated with this deployment: `https://xzkjaxlcsmqveuaj
 2. In Authentication → URL Configuration, set the Site URL to `https://signalpulse-sigma-pink.vercel.app`.
 3. Add `https://signalpulse-sigma-pink.vercel.app/portal-sp9482x.html` to the Redirect URLs allowlist.
 4. Enable email sign-in / magic links.
-5. Obtain the project's publishable key and service-role key. Never expose the service-role key in browser code or commit it to GitHub.
+5. In Settings → API Keys, use the new Publishable key (`sb_publishable_...`) and Secret key (`sb_secret_...`). If only legacy `anon` / `service_role` keys appear, create the new key pair; the code also supports the legacy service-role key as a fallback. Never expose the secret key in browser code or commit it to GitHub.
 
 ### Vercel environment variables
 
