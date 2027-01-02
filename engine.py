@@ -138,9 +138,9 @@ def deduplicate(items):
 
 def publish_to_supabase(items):
     base = (os.environ.get("SUPABASE_URL") or "").rstrip("/")
-    key = os.environ.get("SUPABASE_SERVICE_ROLE_KEY") or ""
+    key = os.environ.get("SUPABASE_SECRET_KEY") or os.environ.get("SUPABASE_SERVICE_ROLE_KEY") or ""
     if not base or not key:
-        raise RuntimeError("SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY GitHub secrets are required")
+        raise RuntimeError("SUPABASE_URL and SUPABASE_SECRET_KEY GitHub secrets are required")
     records = []
     for item in items:
         record = dict(item)
