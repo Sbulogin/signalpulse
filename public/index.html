@@ -7,7 +7,6 @@
   <meta name="description" content="SignalPulse.b2b delivers concise public account, hiring and market briefings for internal research and preparation.">
   <title>SignalPulse.b2b — Public Account &amp; Market Briefings</title>
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
   <style>
     :root { color-scheme: dark; }
     html { scroll-behavior: smooth; }
@@ -107,7 +106,7 @@
               <li class="flex gap-3"><span class="text-emerald-400">✓</span> Source attribution and direct source links</li>
               <li class="flex gap-3"><span class="text-emerald-400">✓</span> CSV export for internal research</li>
             </ul>
-            <button id="subscribe-button" type="button" onclick="openSignalPulseCheckout()" class="focus-ring mt-8 flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-400 px-5 py-4 font-semibold text-slate-950 transition hover:bg-emerald-300 disabled:cursor-not-allowed disabled:opacity-60">Subscribe for $49/month <span aria-hidden="true">→</span></button>
+            <a href="/portal-sp9482x.html" class="focus-ring mt-8 flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-400 px-5 py-4 font-semibold text-slate-950 transition hover:bg-emerald-300">Continue to secure sign-in and checkout <span aria-hidden="true">→</span></a>
             <p id="checkout-status" class="mt-3 min-h-5 text-center text-xs text-slate-500" role="status" aria-live="polite">Secure checkout powered by Paddle.</p>
             <p class="mt-3 text-center text-xs leading-5 text-slate-500">By subscribing, you agree to our <a class="underline hover:text-slate-300" href="/terms.html">Terms</a>, <a class="underline hover:text-slate-300" href="/privacy.html">Privacy Policy</a> and <a class="underline hover:text-slate-300" href="/refund.html">Refund Policy</a>.</p>
           </div>
@@ -130,48 +129,7 @@
   </footer>
 
   <script>
-    (function () {
-      var year = document.getElementById('copyright-year');
-      if (year) year.textContent = String(new Date().getFullYear());
-
-      var status = document.getElementById('checkout-status');
-      var button = document.getElementById('subscribe-button');
-      function showStatus(message) {
-        if (status) status.textContent = message;
-      }
-
-      if (window.Paddle && typeof window.Paddle.Initialize === 'function') {
-        window.Paddle.Initialize({
-          token: 'live_d301e25aefcb37fbca1f3638319',
-          eventCallback: function (data) {
-            if (data && data.name === 'checkout.completed') {
-              try { window.localStorage.setItem('sp_sub_active', '1'); } catch (error) {}
-              window.location.href = '/portal-sp9482x.html';
-            }
-          }
-        });
-      } else {
-        showStatus('Checkout is temporarily unavailable. Please refresh and try again.');
-        if (button) button.disabled = true;
-      }
-
-      window.openSignalPulseCheckout = function () {
-        if (!window.Paddle || typeof window.Paddle.Checkout === 'undefined') {
-          showStatus('Checkout is temporarily unavailable. Please refresh and try again.');
-          return;
-        }
-        try {
-          window.Paddle.Checkout.open({
-            items: [{ priceId: 'pri_01mawp62ghtr9wkzg9kxtyr4gp', quantity: 1 }],
-            displayMode: 'overlay',
-            theme: 'dark',
-            locale: 'en'
-          });
-        } catch (error) {
-          showStatus('Checkout could not be opened. Please try again or contact support.');
-        }
-      };
-    })();
-  </script>
-</body>
+    var year = document.getElementById("copyright-year");
+    if (year) year.textContent = String(new Date().getFullYear());
+  </script></body>
 </html>
