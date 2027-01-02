@@ -35,8 +35,7 @@ async function handler(req, res) {
     const customData = data.custom_data || {};
     const suppliedUserId = customData.supabase_user_id || customData.user_id || "";
     const signingSecret = process.env.CHECKOUT_SIGNING_SECRET || "";
-    const isNewSubscription = !existing;
-    if (isNewSubscription && !verifyCheckoutToken(suppliedUserId, customData.sp_checkout_token, signingSecret)) {
+    if (!existing && !verifyCheckoutToken(suppliedUserId, customData.sp_checkout_token, signingSecret)) {
       console.error("Paddle subscription missing valid signed account mapping", eventId, subscriptionId);
       return res.status(422).send("Subscription account mapping could not be verified");
     }
