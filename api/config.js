@@ -6,7 +6,8 @@ module.exports = function handler(req, res) {
     supabaseUrl: process.env.SUPABASE_URL || "",
     supabasePublishableKey: process.env.SUPABASE_PUBLISHABLE_KEY || "",
     paddleClientToken: process.env.PADDLE_CLIENT_TOKEN || "",
-    paddlePriceId: process.env.PADDLE_PRICE_ID || ""
+    paddlePriceId: process.env.PADDLE_PRICE_ID || "",
+    paddleEnvironment: process.env.PADDLE_ENVIRONMENT === "sandbox" ? "sandbox" : "production"
   };
   const missing = Object.entries(values).filter(([, value]) => !value).map(([key]) => key);
   if (missing.length) return json(res, 503, { error: "Service configuration incomplete", missing });
