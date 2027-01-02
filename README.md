@@ -8,7 +8,7 @@ SignalPulse is a subscription service for source-linked public hiring and market
 - The browser receives only the Supabase publishable key.
 - Vercel API routes validate the Supabase access token against Supabase Auth.
 - Subscriber entitlements are checked server-side against the subscription mirror.
-- Paddle webhook signatures are verified against the raw request body with a five-minute replay window.
+- Paddle webhook signatures are verified against the raw request body with a five-second replay window.
 - New Paddle subscriptions are linked to an authenticated SignalPulse user using a server-generated HMAC account token in checkout custom data.
 - Briefing records are stored in Supabase with RLS enabled and no anon/authenticated table grants.
 - The daily GitHub Actions job publishes feed records to Supabase through a service-role-only SQL function. It does not commit subscriber feed data to the public repository.
