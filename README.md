@@ -53,6 +53,8 @@ The daily feed workflow requires both and will fail closed if either is missing.
 
 ### Paddle
 
+Set Paddle Checkout's default payment link to `https://signalpulse-sigma-pink.vercel.app/`.
+
 Create a live notification destination pointing to:
 
 `https://signalpulse-sigma-pink.vercel.app/api/paddle-webhook`
