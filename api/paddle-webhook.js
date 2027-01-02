@@ -1,7 +1,5 @@
-const { verifyPaddleSignature } = require("../lib/security");
+const { verifyPaddleSignature, verifyCheckoutToken } = require("../lib/security");
 const { dbRequest } = require("../lib/supabase");
-
-module.exports.config = { api: { bodyParser: false } };
 
 async function readRawBody(req) {
   const chunks = [];
@@ -9,7 +7,7 @@ async function readRawBody(req) {
   return Buffer.concat(chunks).toString("utf8");
 }
 
-module.exports = async function handler(req, res) {
+async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).send("Method not allowed");
   try {
     const rawBody = await readRawBody(req);
@@ -24,22 +22,26 @@ module.exports = async function handler(req, res) {
     const occurredAt = event.occurred_at || new Date().toISOString();
 
     if (!eventId || !eventType) return res.status(400).send("Invalid event");
-    if (!eventType.startsWith("subscription.")) {
-      return res.status(200).json({ received: true, ignored: true });
-    }
+    if (!eventType.startsWith("subscription.")) return res.status(200).json({ received: true, ignored: true });
 
     const subscriptionId = data.id;
     if (!subscriptionId) return res.status(400).send("Subscription ID missing");
 
     const existingRows = await dbRequest(
-      "subscriptions?select=user_id,last_event_at&subscription_id=eq." + encodeURIComponent(subscriptionId) + "&limit=1"
+      "subscriptions?select=user_id,customer_id,price_id,product_id,last_event_at&subscription_id=eq." +
+      encodeURIComponent(subscriptionId) + "&limit=1"
     );
     const existing = Array.isArray(existingRows) ? existingRows[0] : null;
-    const userId = (data.custom_data && (data.custom_data.supabase_user_id || data.custom_data.user_id)) || (existing && existing.user_id);
-    if (!userId) {
-      console.error("Paddle subscription event has no mapped SignalPulse user", eventId, subscriptionId);
-      return res.status(422).send("Subscription is not linked to a SignalPulse account");
+    const customData = data.custom_data || {};
+    const suppliedUserId = customData.supabase_user_id || customData.user_id || "";
+    const signingSecret = process.env.CHECKOUT_SIGNING_SECRET || "";
+    const isNewSubscription = !existing;
+    if (isNewSubscription && !verifyCheckoutToken(suppliedUserId, customData.sp_checkout_token, signingSecret)) {
+      console.error("Paddle subscription missing valid signed account mapping", eventId, subscriptionId);
+      return res.status(422).send("Subscription account mapping could not be verified");
     }
+    const userId = existing ? existing.user_id : suppliedUserId;
+    if (!userId) return res.status(422).send("Subscription is not linked to a SignalPulse account");
 
     if (existing && existing.last_event_at && Date.parse(occurredAt) < Date.parse(existing.last_event_at)) {
       await dbRequest("paddle_webhook_events", {
@@ -75,10 +77,12 @@ module.exports = async function handler(req, res) {
       headers: { Prefer: "resolution=ignore-duplicates,return=minimal" },
       body: { event_id: eventId, event_type: eventType, occurred_at: occurredAt }
     });
-
     return res.status(200).json({ received: true });
   } catch (error) {
     console.error("SignalPulse Paddle webhook error:", error.message);
     return res.status(500).send("Webhook processing failed");
   }
-};
+}
+
+handler.config = { api: { bodyParser: false } };
+module.exports = handler;
