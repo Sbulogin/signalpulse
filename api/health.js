@@ -9,7 +9,8 @@ module.exports = function handler(req, res) {
     paddleClientToken: Boolean(process.env.PADDLE_CLIENT_TOKEN),
     paddlePriceId: Boolean(process.env.PADDLE_PRICE_ID),
     paddleApiKey: Boolean(process.env.PADDLE_API_KEY),
-    paddleWebhookSecret: Boolean(process.env.PADDLE_WEBHOOK_SECRET)
+    paddleWebhookSecret: Boolean(process.env.PADDLE_WEBHOOK_SECRET),
+    checkoutSigningSecret: Boolean(process.env.CHECKOUT_SIGNING_SECRET)
   };
   const ready = Object.values(checks).every(Boolean);
   return json(res, ready ? 200 : 503, { status: ready ? "configured" : "configuration_required", checks });
