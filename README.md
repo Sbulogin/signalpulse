@@ -28,12 +28,13 @@ Project URL currently associated with this deployment: `https://xzkjaxlcsmqveuaj
 
 ### Vercel environment variables
 
-Set these for Production and Preview, then redeploy:
+Set these for Production and Preview, then redeploy. Use live Paddle credentials and `PADDLE_ENVIRONMENT=production` in Production; use separate sandbox credentials and `PADDLE_ENVIRONMENT=sandbox` in Preview. Paddle sandbox has separate products, prices, API keys, client tokens and webhook destinations.
 
 - `SUPABASE_URL`
 - `SUPABASE_PUBLISHABLE_KEY`
 - `SUPABASE_SERVICE_ROLE_KEY` (server-side only)
 - `PADDLE_CLIENT_TOKEN` (client-side Paddle token)
+- `PADDLE_ENVIRONMENT` (`production` for live; `sandbox` for preview/testing)
 - `PADDLE_PRICE_ID` (existing monthly price: `pri_01mawp62ghtr9wkzg9kxtyr4gp`)
 - `PADDLE_API_KEY` (server-side only)
 - `PADDLE_WEBHOOK_SECRET` (server-side only)
