@@ -1,1247 +1,1257 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "mode": "public_account_and_market_briefings",
-  "total": 124,
+  "total": 125,
   "items": [
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
+      "company": "VetsEZ",
+      "role": "Applied AI Solution Architect (Remote Opportunity)",
+      "track": "Engineering & AI",
+      "tags": "programming",
+      "url": "https://remoteOK.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+      "briefing_note": "VetsEZ listed Applied AI Solution Architect (Remote Opportunity) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "Remote OK",
+      "company": "NVIDIA",
+      "role": "Cybersecurity AI Product Engineer, Software Enterprise Products",
+      "track": "Engineering & AI",
+      "tags": "devops",
+      "url": "https://remoteOK.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
+      "briefing_note": "NVIDIA listed Cybersecurity AI Product Engineer, Software Enterprise Products (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "Remote OK",
+      "company": "NVIDIA",
+      "role": "Senior Perception Software Engineer",
+      "track": "Engineering & AI",
+      "tags": "programming",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621",
+      "briefing_note": "NVIDIA listed Senior Perception Software Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "Remote OK",
+      "company": "Super Dispatch",
+      "role": "Senior Product Designer",
+      "track": "Design & Creative",
+      "tags": "design",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-designer-super-dispatch-1139618",
+      "briefing_note": "Super Dispatch listed Senior Product Designer (Design & Creative). Public listing points to interface, brand, or creative system updates."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Samsara",
       "role": "Sr. Manager, Core Operations",
       "track": "Operations",
       "tags": "exec",
       "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615",
-      "briefing_note": "Samsara listed Sr. Manager, Core Operations (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Samsara listed Sr. Manager, Core Operations (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Zscaler",
       "role": "Account Executive, Commercial - Private Equity",
       "track": "Design & Creative",
       "tags": "sales",
       "url": "https://remoteOK.com/remote-jobs/remote-account-executive-commercial-private-equity-zscaler-1139614",
-      "briefing_note": "Zscaler listed Account Executive, Commercial - Private Equity (Design & Creative). Public listing points to interface, brand, or creative system updates.",
-      "source": "Remote OK"
+      "briefing_note": "Zscaler listed Account Executive, Commercial - Private Equity (Design & Creative). Public listing points to interface, brand, or creative system updates."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Yubico Inc.",
       "role": "Enterprise Account Director, Department of Defense",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-director-department-of-defense-yubico-inc-1139611",
-      "briefing_note": "Yubico Inc. listed Enterprise Account Director, Department of Defense (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Yubico Inc. listed Enterprise Account Director, Department of Defense (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "6sense",
       "role": "Senior Advertising Account Executive",
       "track": "Operations",
       "tags": "sales",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-advertising-account-executive-6sense-1139610",
-      "briefing_note": "6sense listed Senior Advertising Account Executive (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "6sense listed Senior Advertising Account Executive (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Nabi",
       "role": "Registered Dietitian",
       "track": "Operations",
       "tags": "education, consulting, customer support, exec, medical, full time, part time",
       "url": "https://remoteOK.com/remote-jobs/remote-registered-dietitian-nabi-1139609",
-      "briefing_note": "Nabi listed Registered Dietitian (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Nabi listed Registered Dietitian (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "VetsEZ",
       "role": "Senior Technical Recruiter (Remote Opportunity)",
       "track": "Design & Creative",
       "tags": "exec",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-recruiter-remote-opportunity-vetsez-1139608",
-      "briefing_note": "VetsEZ listed Senior Technical Recruiter (Remote Opportunity) (Design & Creative). Public listing points to interface, brand, or creative system updates.",
-      "source": "Remote OK"
+      "briefing_note": "VetsEZ listed Senior Technical Recruiter (Remote Opportunity) (Design & Creative). Public listing points to interface, brand, or creative system updates."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Fullscript",
       "role": "Practice Growth Specialist",
       "track": "Product",
       "tags": "customer support",
       "url": "https://remoteOK.com/remote-jobs/remote-practice-growth-specialist-fullscript-1139604",
-      "briefing_note": "Fullscript listed Practice Growth Specialist (Product). Public opening signals roadmap, adoption, or market-research priorities.",
-      "source": "Remote OK"
+      "briefing_note": "Fullscript listed Practice Growth Specialist (Product). Public opening signals roadmap, adoption, or market-research priorities."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "CrowdStrike",
       "role": "Sr. Principal Engineer, Frontier Agentic AI (Remote)",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-sr-principal-engineer-frontier-agentic-ai-remote-crowdstrike-1139602",
-      "briefing_note": "CrowdStrike listed Sr. Principal Engineer, Frontier Agentic AI (Remote) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "CrowdStrike listed Sr. Principal Engineer, Frontier Agentic AI (Remote) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Motorola Solutions",
       "role": "DevOps Engineer (US Remote)",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601",
-      "briefing_note": "Motorola Solutions listed DevOps Engineer (US Remote) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Motorola Solutions listed DevOps Engineer (US Remote) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Mind Computing",
       "role": "Technical Writer (Remote Opportunity)",
       "track": "Operations",
       "tags": "other",
       "url": "https://remoteOK.com/remote-jobs/remote-technical-writer-remote-opportunity-mind-computing-1139600",
-      "briefing_note": "Mind Computing listed Technical Writer (Remote Opportunity) (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Mind Computing listed Technical Writer (Remote Opportunity) (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Mind Computing",
       "role": "UI/UX Designer (Remote Opportunity)",
       "track": "Design & Creative",
       "tags": "design",
       "url": "https://remoteOK.com/remote-jobs/remote-ui-ux-designer-remote-opportunity-mind-computing-1139595",
-      "briefing_note": "Mind Computing listed UI/UX Designer (Remote Opportunity) (Design & Creative). Public listing points to interface, brand, or creative system updates.",
-      "source": "Remote OK"
+      "briefing_note": "Mind Computing listed UI/UX Designer (Remote Opportunity) (Design & Creative). Public listing points to interface, brand, or creative system updates."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Unisys",
       "role": "Senior COBOL Programmer, zOS Mainframe",
-      "track": "Operations",
+      "track": "Engineering & AI",
       "tags": "programming",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-cobol-programmer-zos-mainframe-unisys-1139594",
-      "briefing_note": "Unisys listed Senior COBOL Programmer, zOS Mainframe (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Unisys listed Senior COBOL Programmer, zOS Mainframe (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "BrowserStack",
       "role": "Senior Account Executive - Inbound Sales",
       "track": "Operations",
       "tags": "sales",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-inbound-sales-browserstack-1139593",
-      "briefing_note": "BrowserStack listed Senior Account Executive - Inbound Sales (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "BrowserStack listed Senior Account Executive - Inbound Sales (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "CrowdStrike",
       "role": "Regional Sales Manager, Public Sector (Transport)",
       "track": "Operations",
       "tags": "sales",
       "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-public-sector-transport-crowdstrike-1139590",
-      "briefing_note": "CrowdStrike listed Regional Sales Manager, Public Sector (Transport) (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "CrowdStrike listed Regional Sales Manager, Public Sector (Transport) (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Zscaler",
       "role": "Sales Engineering Director - Emerging Markets",
       "track": "Engineering & AI",
       "tags": "programming",
       "url": "https://remoteOK.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589",
-      "briefing_note": "Zscaler listed Sales Engineering Director - Emerging Markets (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Zscaler listed Sales Engineering Director - Emerging Markets (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Zscaler",
       "role": "Regional Director Enterprise",
       "track": "Operations",
       "tags": "exec",
       "url": "https://remoteOK.com/remote-jobs/remote-regional-director-enterprise-zscaler-1139588",
-      "briefing_note": "Zscaler listed Regional Director Enterprise (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Zscaler listed Regional Director Enterprise (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Robinhood",
       "role": "Insider Threat Investigator",
       "track": "Operations",
       "tags": "programming",
       "url": "https://remoteOK.com/remote-jobs/remote-insider-threat-investigator-robinhood-1139587",
-      "briefing_note": "Robinhood listed Insider Threat Investigator (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Robinhood listed Insider Threat Investigator (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Fundingo",
       "role": "Lead Salesforce Developer",
       "track": "Engineering & AI",
       "tags": "salesforce, dev, design, infosec, education, consulting, technical, customer support, testing, web dev, accounting, finance, cloud, git, api, admin, exec, ops, sales, golang, engineer, full time, digital nomad",
       "url": "https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586",
-      "briefing_note": "Fundingo listed Lead Salesforce Developer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Fundingo listed Lead Salesforce Developer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "ÅURA",
       "role": "Senior Technical Support Lead (6 Month Fixed-Term)",
       "track": "Operations",
       "tags": "customer support",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-support-lead-6-month-fixed-term-oura-1139585",
-      "briefing_note": "ÅURA listed Senior Technical Support Lead (6 Month Fixed-Term) (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "ÅURA listed Senior Technical Support Lead (6 Month Fixed-Term) (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "CDW",
       "role": "Principal Enterprise Strategist - Services Engagement",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-principal-enterprise-strategist-services-engagement-cdw-1139579",
-      "briefing_note": "CDW listed Principal Enterprise Strategist - Services Engagement (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "CDW listed Principal Enterprise Strategist - Services Engagement (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Neuroscale AI",
       "role": "Founding Software Engineer",
       "track": "Engineering & AI",
       "tags": "dev, design, saas, react, redis, hr, sys admin, infosec, exec, technical, recruiter, customer support, marketing, web dev, javascript, typescript, api, engineer, digital nomad",
       "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
-      "briefing_note": "Neuroscale AI listed Founding Software Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Neuroscale AI listed Founding Software Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Ad Hoc",
       "role": "Staff DevOps Eng",
       "track": "Engineering & AI",
       "tags": "design, ansible, sys admin, infosec, technical, customer support, dev, travel, devops, education, cloud, exec, ops, medical, recruiter, engineer, digital nomad",
       "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
-      "briefing_note": "Ad Hoc listed Staff DevOps Eng (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Ad Hoc listed Staff DevOps Eng (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "NVIDIA",
       "role": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
-      "briefing_note": "NVIDIA listed Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "NVIDIA listed Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Fiserv",
       "role": "Senior Compliance & Risk Advisor, EMEA",
       "track": "Operations",
       "tags": "other",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-compliance-risk-advisor-emea-fiserv-1139575",
-      "briefing_note": "Fiserv listed Senior Compliance & Risk Advisor, EMEA (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Fiserv listed Senior Compliance & Risk Advisor, EMEA (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "NVIDIA",
       "role": "System Software Engineer",
       "track": "Engineering & AI",
       "tags": "programming",
       "url": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
-      "briefing_note": "NVIDIA listed System Software Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "NVIDIA listed System Software Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Uvation",
       "role": "Accountant- Netsuite",
       "track": "Design & Creative",
       "tags": "finance",
       "url": "https://remoteOK.com/remote-jobs/remote-accountant-netsuite-uvation-1139568",
-      "briefing_note": "Uvation listed Accountant- Netsuite (Design & Creative). Public listing points to interface, brand, or creative system updates.",
-      "source": "Remote OK"
+      "briefing_note": "Uvation listed Accountant- Netsuite (Design & Creative). Public listing points to interface, brand, or creative system updates."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Keeper Security",
       "role": "Marketing Analytics Manager",
       "track": "Product",
       "tags": "marketing",
       "url": "https://remoteOK.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566",
-      "briefing_note": "Keeper Security listed Marketing Analytics Manager (Product). Public opening signals roadmap, adoption, or market-research priorities.",
-      "source": "Remote OK"
+      "briefing_note": "Keeper Security listed Marketing Analytics Manager (Product). Public opening signals roadmap, adoption, or market-research priorities."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Rubrik Job Board",
       "role": "Analyst Relations Manager",
       "track": "Operations",
       "tags": "marketing",
       "url": "https://remoteOK.com/remote-jobs/remote-analyst-relations-manager-rubrik-job-board-1139565",
-      "briefing_note": "Rubrik Job Board listed Analyst Relations Manager (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Rubrik Job Board listed Analyst Relations Manager (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Mirantis",
       "role": "Product Manager - AI Inference & Model Serving",
       "track": "Engineering & AI",
       "tags": "product",
       "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
-      "briefing_note": "Mirantis listed Product Manager - AI Inference & Model Serving (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Mirantis listed Product Manager - AI Inference & Model Serving (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Mirantis",
       "role": "Product Manager, AI Inference Infrastructure",
       "track": "Engineering & AI",
       "tags": "product",
       "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562",
-      "briefing_note": "Mirantis listed Product Manager, AI Inference Infrastructure (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Mirantis listed Product Manager, AI Inference Infrastructure (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Red Hat",
       "role": "Specialist Adoption Architect",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560",
-      "briefing_note": "Red Hat listed Specialist Adoption Architect (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Red Hat listed Specialist Adoption Architect (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "NVIDIA",
       "role": "Cloud Services Software Engineer",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
-      "briefing_note": "NVIDIA listed Cloud Services Software Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "NVIDIA listed Cloud Services Software Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Mirantis",
       "role": "Senior HPC Networking Engineer",
       "track": "Engineering & AI",
       "tags": "customer support",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-hpc-networking-engineer-mirantis-1139549",
-      "briefing_note": "Mirantis listed Senior HPC Networking Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Mirantis listed Senior HPC Networking Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Zscaler",
       "role": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors",
       "track": "Engineering & AI",
       "tags": "customer support",
       "url": "https://remoteOK.com/remote-jobs/remote-principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-zscaler-1139548",
-      "briefing_note": "Zscaler listed Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Zscaler listed Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Protective Life",
       "role": "Customer Experience Manager",
       "track": "Operations",
       "tags": "exec",
       "url": "https://remoteOK.com/remote-jobs/remote-customer-experience-manager-protective-life-1139547",
-      "briefing_note": "Protective Life listed Customer Experience Manager (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Protective Life listed Customer Experience Manager (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "GitLab",
       "role": "Senior Manager of Public Sector, Professional Services",
       "track": "Operations",
       "tags": "customer support",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-of-public-sector-professional-services-gitlab-1139545",
-      "briefing_note": "GitLab listed Senior Manager of Public Sector, Professional Services (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "GitLab listed Senior Manager of Public Sector, Professional Services (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "PDI Technologies",
       "role": "Senior Director of Engineering, Security Solutions (AI-First)",
       "track": "Engineering & AI",
       "tags": "programming",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
-      "briefing_note": "PDI Technologies listed Senior Director of Engineering, Security Solutions (AI-First) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "PDI Technologies listed Senior Director of Engineering, Security Solutions (AI-First) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Entrata",
       "role": "Senior Technical Support Representative",
       "track": "Operations",
       "tags": "customer support",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-support-representative-entrata-1139540",
-      "briefing_note": "Entrata listed Senior Technical Support Representative (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Entrata listed Senior Technical Support Representative (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Salsify",
       "role": "Senior Network Success Manager",
       "track": "Operations",
       "tags": "programming",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-network-success-manager-salsify-1139539",
-      "briefing_note": "Salsify listed Senior Network Success Manager (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Salsify listed Senior Network Success Manager (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Mission Inbox",
       "role": "Content Orchestrator",
       "track": "Design & Creative",
       "tags": "design, saas, customer support, marketing, speech, video, exec, content writing, sales, full time, digital nomad",
       "url": "https://remoteOK.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538",
-      "briefing_note": "Mission Inbox listed Content Orchestrator (Design & Creative). Public listing points to interface, brand, or creative system updates.",
-      "source": "Remote OK"
+      "briefing_note": "Mission Inbox listed Content Orchestrator (Design & Creative). Public listing points to interface, brand, or creative system updates."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "CrowdStrike",
       "role": "Director, Federal PPS & Partner Delivery (Remote)",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536",
-      "briefing_note": "CrowdStrike listed Director, Federal PPS & Partner Delivery (Remote) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "CrowdStrike listed Director, Federal PPS & Partner Delivery (Remote) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "CrowdStrike",
       "role": "Professional Services Associate Project Manager (Remote)",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535",
-      "briefing_note": "CrowdStrike listed Professional Services Associate Project Manager (Remote) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "CrowdStrike listed Professional Services Associate Project Manager (Remote) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "CrowdStrike",
       "role": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
-      "briefing_note": "CrowdStrike listed Professional Services Technical Operations Engineer- Agentic AI (Remote) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "CrowdStrike listed Professional Services Technical Operations Engineer- Agentic AI (Remote) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Ping Identity",
       "role": "Senior Marketing Orchestration Manager",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-marketing-orchestration-manager-ping-identity-1139533",
-      "briefing_note": "Ping Identity listed Senior Marketing Orchestration Manager (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Ping Identity listed Senior Marketing Orchestration Manager (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Oportun",
       "role": "Staff Machine Learning Scientist (R14406)",
       "track": "Product",
       "tags": "product",
       "url": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
-      "briefing_note": "Oportun listed Staff Machine Learning Scientist (R14406) (Product). Public opening signals roadmap, adoption, or market-research priorities.",
-      "source": "Remote OK"
+      "briefing_note": "Oportun listed Staff Machine Learning Scientist (R14406) (Product). Public opening signals roadmap, adoption, or market-research priorities."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "SkyCell AG",
       "role": "Full Stack Software Engineer",
       "track": "Engineering & AI",
       "tags": "full stack, dev, design, react, front end, infosec, docker, technical, customer support, testing, marketing, quality assurance, finance, java, postgres, typescript, api, ops, sys admin, medical, engineer, backend, digital nomad",
       "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
-      "briefing_note": "SkyCell AG listed Full Stack Software Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "SkyCell AG listed Full Stack Software Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Syneos Health",
       "role": "CDA II",
       "track": "Operations",
       "tags": "customer support",
       "url": "https://remoteOK.com/remote-jobs/remote-cda-ii-syneos-health-1139528",
-      "briefing_note": "Syneos Health listed CDA II (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Syneos Health listed CDA II (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "CrowdStrike",
       "role": "Platform Professional Services Architect (Remote, MEX)",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527",
-      "briefing_note": "CrowdStrike listed Platform Professional Services Architect (Remote, MEX) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "CrowdStrike listed Platform Professional Services Architect (Remote, MEX) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "CrowdStrike",
       "role": "Subcontractor Manager - Incident Response Services (Remote)",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-subcontractor-manager-incident-response-services-remote-crowdstrike-1139525",
-      "briefing_note": "CrowdStrike listed Subcontractor Manager - Incident Response Services (Remote) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "CrowdStrike listed Subcontractor Manager - Incident Response Services (Remote) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Current",
       "role": "Senior Product Strategist (Freelance | Mat Leave)",
       "track": "Product",
       "tags": "other",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-strategist-freelance-mat-leave-current-1139523",
-      "briefing_note": "Current listed Senior Product Strategist (Freelance | Mat Leave) (Product). Public opening signals roadmap, adoption, or market-research priorities.",
-      "source": "Remote OK"
+      "briefing_note": "Current listed Senior Product Strategist (Freelance | Mat Leave) (Product). Public opening signals roadmap, adoption, or market-research priorities."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "GitLab",
       "role": "Senior Revenue Analytics Analyst",
       "track": "Operations",
       "tags": "product",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522",
-      "briefing_note": "GitLab listed Senior Revenue Analytics Analyst (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "GitLab listed Senior Revenue Analytics Analyst (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "GitLab",
       "role": "Engineering Manager, Trigger and Catalogue",
       "track": "Engineering & AI",
       "tags": "programming",
       "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-trigger-and-catalogue-gitlab-1139521",
-      "briefing_note": "GitLab listed Engineering Manager, Trigger and Catalogue (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "GitLab listed Engineering Manager, Trigger and Catalogue (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "GitLab",
       "role": "New Business Account Executive - DACH",
       "track": "Operations",
       "tags": "sales",
       "url": "https://remoteOK.com/remote-jobs/remote-new-business-account-executive-dach-gitlab-1139520",
-      "briefing_note": "GitLab listed New Business Account Executive - DACH (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "GitLab listed New Business Account Executive - DACH (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Mastercard",
       "role": "Director, Account Management - Digital Partnerships & Fintech",
       "track": "Product",
       "tags": "product",
       "url": "https://remoteOK.com/remote-jobs/remote-director-account-management-digital-partnerships-fintech-mastercard-1139518",
-      "briefing_note": "Mastercard listed Director, Account Management - Digital Partnerships & Fintech (Product). Public opening signals roadmap, adoption, or market-research priorities.",
-      "source": "Remote OK"
+      "briefing_note": "Mastercard listed Director, Account Management - Digital Partnerships & Fintech (Product). Public opening signals roadmap, adoption, or market-research priorities."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Syneos Health",
       "role": "Principal Biostatistician - Biomarker - Anywhere in Europe",
       "track": "Operations",
       "tags": "customer support",
       "url": "https://remoteOK.com/remote-jobs/remote-principal-biostatistician-biomarker-anywhere-in-europe-syneos-health-1139514",
-      "briefing_note": "Syneos Health listed Principal Biostatistician - Biomarker - Anywhere in Europe (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Syneos Health listed Principal Biostatistician - Biomarker - Anywhere in Europe (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Hard Rock Digital",
       "role": "Director - Sportsbook CRM",
       "track": "Product",
       "tags": "marketing",
       "url": "https://remoteOK.com/remote-jobs/remote-director-sportsbook-crm-hard-rock-digital-1139512",
-      "briefing_note": "Hard Rock Digital listed Director - Sportsbook CRM (Product). Public opening signals roadmap, adoption, or market-research priorities.",
-      "source": "Remote OK"
+      "briefing_note": "Hard Rock Digital listed Director - Sportsbook CRM (Product). Public opening signals roadmap, adoption, or market-research priorities."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Hard Rock Digital",
       "role": "Manager - Conversion Rate Optimization",
       "track": "Product",
       "tags": "marketing",
       "url": "https://remoteOK.com/remote-jobs/remote-manager-conversion-rate-optimization-hard-rock-digital-1139511",
-      "briefing_note": "Hard Rock Digital listed Manager - Conversion Rate Optimization (Product). Public opening signals roadmap, adoption, or market-research priorities.",
-      "source": "Remote OK"
+      "briefing_note": "Hard Rock Digital listed Manager - Conversion Rate Optimization (Product). Public opening signals roadmap, adoption, or market-research priorities."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Hard Rock Digital",
       "role": "Manager - Casino Brand Marketing",
       "track": "Product",
       "tags": "marketing",
       "url": "https://remoteOK.com/remote-jobs/remote-manager-casino-brand-marketing-hard-rock-digital-1139510",
-      "briefing_note": "Hard Rock Digital listed Manager - Casino Brand Marketing (Product). Public opening signals roadmap, adoption, or market-research priorities.",
-      "source": "Remote OK"
+      "briefing_note": "Hard Rock Digital listed Manager - Casino Brand Marketing (Product). Public opening signals roadmap, adoption, or market-research priorities."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Xsolla",
       "role": "Program Manager, Shop Builder",
       "track": "Design & Creative",
       "tags": "product",
       "url": "https://remoteOK.com/remote-jobs/remote-program-manager-shop-builder-xsolla-1139509",
-      "briefing_note": "Xsolla listed Program Manager, Shop Builder (Design & Creative). Public listing points to interface, brand, or creative system updates.",
-      "source": "Remote OK"
+      "briefing_note": "Xsolla listed Program Manager, Shop Builder (Design & Creative). Public listing points to interface, brand, or creative system updates."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Solvative",
       "role": "AI/ML Engineer",
       "track": "Engineering & AI",
       "tags": "programming",
       "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
-      "briefing_note": "Solvative listed AI/ML Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Solvative listed AI/ML Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "NVIDIA",
       "role": "CUDA Python Technical Product Manager",
       "track": "Product",
       "tags": "product",
       "url": "https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507",
-      "briefing_note": "NVIDIA listed CUDA Python Technical Product Manager (Product). Public opening signals roadmap, adoption, or market-research priorities.",
-      "source": "Remote OK"
+      "briefing_note": "NVIDIA listed CUDA Python Technical Product Manager (Product). Public opening signals roadmap, adoption, or market-research priorities."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "NVIDIA",
       "role": "Senior Incident Response Technical Program Manager",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-incident-response-technical-program-manager-nvidia-1139506",
-      "briefing_note": "NVIDIA listed Senior Incident Response Technical Program Manager (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "NVIDIA listed Senior Incident Response Technical Program Manager (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "NVIDIA",
       "role": "Associate General Counsel, Global Trade",
       "track": "Operations",
       "tags": "other",
       "url": "https://remoteOK.com/remote-jobs/remote-associate-general-counsel-global-trade-nvidia-1139505",
-      "briefing_note": "NVIDIA listed Associate General Counsel, Global Trade (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "NVIDIA listed Associate General Counsel, Global Trade (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "CrowdStrike",
       "role": "Security Advisor II, Falcon Complete (Remote)",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-security-advisor-ii-falcon-complete-remote-crowdstrike-1139504",
-      "briefing_note": "CrowdStrike listed Security Advisor II, Falcon Complete (Remote) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "CrowdStrike listed Security Advisor II, Falcon Complete (Remote) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "CrowdStrike",
       "role": "Sr. Intel Public Relations Specialist (Remote)",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-sr-intel-public-relations-specialist-remote-crowdstrike-1139502",
-      "briefing_note": "CrowdStrike listed Sr. Intel Public Relations Specialist (Remote) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "CrowdStrike listed Sr. Intel Public Relations Specialist (Remote) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Juniper Square",
       "role": "Order Operations Analyst",
       "track": "Operations",
       "tags": "other",
       "url": "https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501",
-      "briefing_note": "Juniper Square listed Order Operations Analyst (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Juniper Square listed Order Operations Analyst (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Vultr",
       "role": "Customer Reliability Engineer",
       "track": "Engineering & AI",
       "tags": "programming",
       "url": "https://remoteOK.com/remote-jobs/remote-customer-reliability-engineer-vultr-1139500",
-      "briefing_note": "Vultr listed Customer Reliability Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Vultr listed Customer Reliability Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "AllTrails",
       "role": "Outdoor Data Operations Contractor",
       "track": "Operations",
       "tags": "other",
       "url": "https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499",
-      "briefing_note": "AllTrails listed Outdoor Data Operations Contractor (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "AllTrails listed Outdoor Data Operations Contractor (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Vultr",
       "role": "Senior Customer Reliability Engineer",
       "track": "Engineering & AI",
       "tags": "programming",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-reliability-engineer-vultr-1139498",
-      "briefing_note": "Vultr listed Senior Customer Reliability Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Vultr listed Senior Customer Reliability Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Vultr",
       "role": "Resident Network Engineer",
       "track": "Engineering & AI",
       "tags": "programming",
       "url": "https://remoteOK.com/remote-jobs/remote-resident-network-engineer-vultr-1139497",
-      "briefing_note": "Vultr listed Resident Network Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Vultr listed Resident Network Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Mixpanel",
       "role": "Senior Account Executive",
       "track": "Operations",
       "tags": "sales",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-mixpanel-1139495",
-      "briefing_note": "Mixpanel listed Senior Account Executive (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Mixpanel listed Senior Account Executive (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Mixpanel",
       "role": "Account Executive",
       "track": "Operations",
       "tags": "sales",
       "url": "https://remoteOK.com/remote-jobs/remote-account-executive-mixpanel-1139494",
-      "briefing_note": "Mixpanel listed Account Executive (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Mixpanel listed Account Executive (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Lattice",
       "role": "Head of Product Marketing",
       "track": "Product",
       "tags": "marketing",
       "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-marketing-lattice-1139492",
-      "briefing_note": "Lattice listed Head of Product Marketing (Product). Public opening signals roadmap, adoption, or market-research priorities.",
-      "source": "Remote OK"
+      "briefing_note": "Lattice listed Head of Product Marketing (Product). Public opening signals roadmap, adoption, or market-research priorities."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Lattice",
       "role": "Creative Director",
       "track": "Design & Creative",
       "tags": "marketing",
       "url": "https://remoteOK.com/remote-jobs/remote-creative-director-lattice-1139491",
-      "briefing_note": "Lattice listed Creative Director (Design & Creative). Public listing points to interface, brand, or creative system updates.",
-      "source": "Remote OK"
+      "briefing_note": "Lattice listed Creative Director (Design & Creative). Public listing points to interface, brand, or creative system updates."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Think Ahead",
       "role": "Senior Security Engineer",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489",
-      "briefing_note": "Think Ahead listed Senior Security Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Think Ahead listed Senior Security Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Stardog",
       "role": "Solution Architect - US",
       "track": "Engineering & AI",
       "tags": "customer support",
       "url": "https://remoteOK.com/remote-jobs/remote-solution-architect-us-stardog-1139488",
-      "briefing_note": "Stardog listed Solution Architect - US (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Stardog listed Solution Architect - US (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "eBay",
       "role": "Senior Linux Security Engineer",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484",
-      "briefing_note": "eBay listed Senior Linux Security Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "eBay listed Senior Linux Security Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Guidewire",
       "role": "Senior Employee Relations Partner",
       "track": "Operations",
       "tags": "other",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-employee-relations-partner-guidewire-1139483",
-      "briefing_note": "Guidewire listed Senior Employee Relations Partner (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Guidewire listed Senior Employee Relations Partner (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Unisys",
       "role": "IBM z/OS Systems Administrator",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-ibm-z-os-systems-administrator-unisys-1139482",
-      "briefing_note": "Unisys listed IBM z/OS Systems Administrator (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Unisys listed IBM z/OS Systems Administrator (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Unisys",
       "role": "Associate Systems Admin",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-associate-systems-admin-unisys-1139481",
-      "briefing_note": "Unisys listed Associate Systems Admin (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "Unisys listed Associate Systems Admin (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Zoom",
       "role": "Head of Product and Technology Finance",
-      "track": "Product",
+      "track": "Operations",
       "tags": "product",
       "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-and-technology-finance-zoom-1139480",
-      "briefing_note": "Zoom listed Head of Product and Technology Finance (Product). Public opening signals roadmap, adoption, or market-research priorities.",
-      "source": "Remote OK"
+      "briefing_note": "Zoom listed Head of Product and Technology Finance (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "BrowserStack",
       "role": "Associate Technical Program Manager",
       "track": "Operations",
       "tags": "exec",
       "url": "https://remoteOK.com/remote-jobs/remote-associate-technical-program-manager-browserstack-1139479",
-      "briefing_note": "BrowserStack listed Associate Technical Program Manager (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "BrowserStack listed Associate Technical Program Manager (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "NielsenIQ",
       "role": "Senior Research Analyst",
       "track": "Operations",
       "tags": "customer support",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-research-analyst-nielseniq-1139477",
-      "briefing_note": "NielsenIQ listed Senior Research Analyst (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "NielsenIQ listed Senior Research Analyst (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "CDW",
       "role": "Principal Solutions Engineer, Amazon Connect",
       "track": "Engineering & AI",
       "tags": "programming",
       "url": "https://remoteOK.com/remote-jobs/remote-principal-solutions-engineer-amazon-connect-cdw-1139476",
-      "briefing_note": "CDW listed Principal Solutions Engineer, Amazon Connect (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "CDW listed Principal Solutions Engineer, Amazon Connect (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Model N",
       "role": "Senior People Operations Specialist",
       "track": "Operations",
       "tags": "product",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-people-operations-specialist-model-n-1139475",
-      "briefing_note": "Model N listed Senior People Operations Specialist (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Model N listed Senior People Operations Specialist (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "SailPoint",
       "role": "Sr. Sales Commission Analyst",
       "track": "Operations",
       "tags": "programming",
       "url": "https://remoteOK.com/remote-jobs/remote-sr-sales-commission-analyst-sailpoint-1139473",
-      "briefing_note": "SailPoint listed Sr. Sales Commission Analyst (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "SailPoint listed Sr. Sales Commission Analyst (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "LaBottega USA",
       "role": "$6K Monthly Customer Service Agent",
-      "track": "Product",
+      "track": "Operations",
       "tags": "customer support, exec, sales, marketing, finance, full time, accounting, virtual assistant, admin, front end",
       "url": "https://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
-      "briefing_note": "LaBottega USA listed $6K Monthly Customer Service Agent (Product). Public opening signals roadmap, adoption, or market-research priorities.",
-      "source": "Remote OK"
+      "briefing_note": "LaBottega USA listed $6K Monthly Customer Service Agent (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Hugging Face",
       "role": "Trust & Safety Legal Operations Specialist - US Remote",
       "track": "Operations",
       "tags": "programming",
       "url": "https://remoteOK.com/remote-jobs/remote-trust-safety-legal-operations-specialist-us-remote-hugging-face-1139467",
-      "briefing_note": "Hugging Face listed Trust & Safety Legal Operations Specialist - US Remote (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Hugging Face listed Trust & Safety Legal Operations Specialist - US Remote (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "OpsMill",
       "role": "IT & Security Lead",
       "track": "Engineering & AI",
       "tags": "infosec, design, saas, education, technical, customer support, dev, exec, finance, cloud, admin, ops, engineer, part time, digital nomad",
       "url": "https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466",
-      "briefing_note": "OpsMill listed IT & Security Lead (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "OpsMill listed IT & Security Lead (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "PetVet Care Centers",
       "role": "Information Technology Services Support Specialist",
       "track": "Operations",
       "tags": "hr, sys admin, infosec, education, technical, customer support, dev, microsoft, exec, content writing, ops, digital nomad",
       "url": "https://remoteOK.com/remote-jobs/remote-information-technology-services-support-specialist-petvet-care-centers-1139465",
-      "briefing_note": "PetVet Care Centers listed Information Technology Services Support Specialist (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "PetVet Care Centers listed Information Technology Services Support Specialist (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Red Hat",
       "role": "Corporate Account Executive",
       "track": "Operations",
       "tags": "sales",
       "url": "https://remoteOK.com/remote-jobs/remote-corporate-account-executive-red-hat-1139464",
-      "briefing_note": "Red Hat listed Corporate Account Executive (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Red Hat listed Corporate Account Executive (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Zoom",
       "role": "Head of CX Sales, APAC",
       "track": "Operations",
       "tags": "sales",
       "url": "https://remoteOK.com/remote-jobs/remote-head-of-cx-sales-apac-zoom-1139462",
-      "briefing_note": "Zoom listed Head of CX Sales, APAC (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Zoom listed Head of CX Sales, APAC (Operations). Public role reflects workflow, reporting, or regional operational investment."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Syneos Health",
       "role": "Pr Statistical Programmer(SDTM, ADAM, TLF)",
-      "track": "Operations",
+      "track": "Engineering & AI",
       "tags": "customer support",
       "url": "https://remoteOK.com/remote-jobs/remote-pr-statistical-programmersdtm-adam-tlf-syneos-health-1139461",
-      "briefing_note": "Syneos Health listed Pr Statistical Programmer(SDTM, ADAM, TLF) (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
+      "briefing_note": "Syneos Health listed Pr Statistical Programmer(SDTM, ADAM, TLF) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "Hard Rock Digital",
       "role": "Coordinator - Casino Lifecycle, CRM",
       "track": "Product",
       "tags": "marketing",
       "url": "https://remoteOK.com/remote-jobs/remote-coordinator-casino-lifecycle-crm-hard-rock-digital-1139459",
-      "briefing_note": "Hard Rock Digital listed Coordinator - Casino Lifecycle, CRM (Product). Public opening signals roadmap, adoption, or market-research priorities.",
-      "source": "Remote OK"
+      "briefing_note": "Hard Rock Digital listed Coordinator - Casino Lifecycle, CRM (Product). Public opening signals roadmap, adoption, or market-research priorities."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "NVIDIA",
       "role": "System Software Integration and CI Engineer",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457",
-      "briefing_note": "NVIDIA listed System Software Integration and CI Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "NVIDIA listed System Software Integration and CI Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "Remote OK",
       "company": "NVIDIA",
       "role": "Senior Contract Lifecycle Management Administrator",
       "track": "Engineering & AI",
       "tags": "devops",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-contract-lifecycle-management-administrator-nvidia-1139455",
-      "briefing_note": "NVIDIA listed Senior Contract Lifecycle Management Administrator (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
+      "briefing_note": "NVIDIA listed Senior Contract Lifecycle Management Administrator (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
-      "company": "CrowdStrike",
-      "role": "VP, AI Safety",
-      "track": "Engineering & AI",
-      "tags": "devops",
-      "url": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
-      "briefing_note": "CrowdStrike listed VP, AI Safety (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Vultr",
-      "role": "Senior Forward Deployed Engineer",
-      "track": "Engineering & AI",
-      "tags": "programming",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-vultr-1139451",
-      "briefing_note": "Vultr listed Senior Forward Deployed Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Vultr",
-      "role": "Principal Software Engineer Cloud Networking",
-      "track": "Engineering & AI",
-      "tags": "programming",
-      "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
-      "briefing_note": "Vultr listed Principal Software Engineer Cloud Networking (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "Remote OK"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Sardine",
-      "role": "Fraud Ops Analyst",
-      "track": "Operations",
-      "tags": "programming",
-      "url": "https://remoteOK.com/remote-jobs/remote-fraud-ops-analyst-sardine-1139449",
-      "briefing_note": "Sardine listed Fraud Ops Analyst (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "Remote OK"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Yooli",
-      "role": "FULL TIME: Software Engineer Position - React and Rest",
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "A.Team",
+      "role": "Senior Independent AI Engineer / Architect",
       "track": "Engineering & AI",
       "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Yooli listed FULL TIME: Software Engineer Position - React and Rest (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "We Work Remotely"
+      "url": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "A.Team listed Senior Independent AI Engineer / Architect (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "A.Team",
+      "role": "Senior Independent Software Developer ($90-$170/hr)",
+      "track": "Engineering & AI",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "A.Team listed Senior Independent Software Developer ($90-$170/hr) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "MANTECH",
+      "role": "Principal Cyber Security Engineer",
+      "track": "Engineering & AI",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/mantech-principal-cyber-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "MANTECH listed Principal Cyber Security Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "Shadow Objects",
+      "role": "Enterprise Tier 2 Service Ops & Data Analyst",
+      "track": "Operations",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/shadow-objects-enterprise-tier-2-service-ops-data-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "Shadow Objects listed Enterprise Tier 2 Service Ops & Data Analyst (Operations). Public role reflects workflow, reporting, or regional operational investment."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "Airbnb",
+      "role": "Manager, Data Science - Marketplace Intelligence & Forecasting (Inference)",
+      "track": "Operations",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-manager-data-science-marketplace-intelligence-forecasting-inference?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "Airbnb listed Manager, Data Science - Marketplace Intelligence & Forecasting (Inference) (Operations). Public role reflects workflow, reporting, or regional operational investment."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "Wrike",
+      "role": "Lead HRBP Sales and Marketing",
+      "track": "Operations",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/wrike-lead-hrbp-sales-and-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "Wrike listed Lead HRBP Sales and Marketing (Operations). Public role reflects workflow, reporting, or regional operational investment."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "Mercury",
+      "role": "Senior Analytics Engineer - Marketing",
+      "track": "Engineering & AI",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-analytics-engineer-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "Mercury listed Senior Analytics Engineer - Marketing (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "Mercury",
+      "role": "Art Director - Stories",
+      "track": "Operations",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-art-director-stories?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "Mercury listed Art Director - Stories (Operations). Public role reflects workflow, reporting, or regional operational investment."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "Reddit",
+      "role": "Engineering Manager, Ad Formats Foundation",
+      "track": "Engineering & AI",
+      "tags": "Back-End Programming",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-engineering-manager-ad-formats-foundation?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "briefing_note": "Reddit listed Engineering Manager, Ad Formats Foundation (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "Reddit",
+      "role": "Senior Backend Engineer, Compliance Engineering",
+      "track": "Engineering & AI",
+      "tags": "Back-End Programming",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "briefing_note": "Reddit listed Senior Backend Engineer, Compliance Engineering (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "Reddit",
+      "role": "Senior Android Software Engineer, Consumer Engineering",
+      "track": "Engineering & AI",
+      "tags": "Back-End Programming",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-android-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "briefing_note": "Reddit listed Senior Android Software Engineer, Consumer Engineering (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "BeyondTrust",
+      "role": "Software Development Manager",
+      "track": "Engineering & AI",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "BeyondTrust listed Software Development Manager (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "Mercury",
+      "role": "Senior Infrastructure Engineer",
+      "track": "Engineering & AI",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-infrastructure-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "Mercury listed Senior Infrastructure Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "Mercury",
+      "role": "Senior Full-Stack Engineer",
+      "track": "Engineering & AI",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "Mercury listed Senior Full-Stack Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "GitLab",
+      "role": "Data Scientist, Enterprise Analytics",
+      "track": "Product",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-data-scientist-enterprise-analytics?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "GitLab listed Data Scientist, Enterprise Analytics (Product). Public opening signals roadmap, adoption, or market-research priorities."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "Databricks",
+      "role": "Solutions Architect (Pre-sales) - Kansai Region",
+      "track": "Engineering & AI",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-pre-sales-kansai-region?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "Databricks listed Solutions Architect (Pre-sales) - Kansai Region (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "Kit",
+      "role": "Senior Software Engineer II, Agentic Apps",
+      "track": "Engineering & AI",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "Kit listed Senior Software Engineer II, Agentic Apps (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "TRM Labs",
+      "role": "Threat Intelligence Analyst, Money Laundering Networks",
+      "track": "Operations",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-threat-intelligence-analyst-money-laundering-networks?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "TRM Labs listed Threat Intelligence Analyst, Money Laundering Networks (Operations). Public role reflects workflow, reporting, or regional operational investment."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "Docker",
+      "role": "Senior Principal Forward Deployed Engineer",
+      "track": "Engineering & AI",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/docker-senior-principal-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "Docker listed Senior Principal Forward Deployed Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "SentiLink",
+      "role": "Founding Mobile Software Engineer",
+      "track": "Engineering & AI",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "SentiLink listed Founding Mobile Software Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "DuckDuckGo",
+      "role": "Senior Legal Counsel, Privacy",
+      "track": "Operations",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/duckduckgo-senior-legal-counsel-privacy?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "DuckDuckGo listed Senior Legal Counsel, Privacy (Operations). Public role reflects workflow, reporting, or regional operational investment."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "Tilt",
+      "role": "Senior Credit Manager, US Card",
+      "track": "Operations",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/tilt-senior-credit-manager-us-card?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "Tilt listed Senior Credit Manager, US Card (Operations). Public role reflects workflow, reporting, or regional operational investment."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
+      "company": "Snowflake",
+      "role": "Solution Engineer",
+      "track": "Engineering & AI",
+      "tags": "Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/snowflake-solution-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "briefing_note": "Snowflake listed Solution Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
+    },
+    {
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
       "company": "Bounteous",
       "role": "Lead Forward Deployed Engineer",
       "track": "Engineering & AI",
       "tags": "Full-Stack Programming",
       "url": "https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Bounteous listed Lead Forward Deployed Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "We Work Remotely"
+      "briefing_note": "Bounteous listed Lead Forward Deployed Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     },
     {
-      "detected": "2027-01-01",
+      "detected": "2027-01-02",
+      "source": "We Work Remotely",
       "company": "Revelation Pharma",
       "role": "Vice President of Engineering",
       "track": "Engineering & AI",
       "tags": "Full-Stack Programming",
       "url": "https://weworkremotely.com/remote-jobs/revelation-pharma-vice-president-of-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Revelation Pharma listed Vice President of Engineering (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Reddit",
-      "role": "Full-Stack Software Engineer, Signals",
-      "track": "Engineering & AI",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Reddit listed Full-Stack Software Engineer, Signals (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Stripe",
-      "role": "Integration Engineer (Chicago)",
-      "track": "Engineering & AI",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Stripe listed Integration Engineer (Chicago) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Sezzle",
-      "role": "Senior Database Reliability Engineer",
-      "track": "Engineering & AI",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Sezzle listed Senior Database Reliability Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Doximity",
-      "role": "Senior Software Engineer",
-      "track": "Engineering & AI",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Doximity listed Senior Software Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Mercury",
-      "role": "Engineering Manager - Payroll",
-      "track": "Engineering & AI",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-engineering-manager-payroll?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Mercury listed Engineering Manager - Payroll (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Think Ahead",
-      "role": "Business Process Engineer",
-      "track": "Engineering & AI",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/think-ahead-business-process-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Think Ahead listed Business Process Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Think Ahead",
-      "role": "Business Quality Analyst",
-      "track": "Operations",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/think-ahead-business-quality-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Think Ahead listed Business Quality Analyst (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Revinate",
-      "role": "Product Outcome Manager",
-      "track": "Product",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/revinate-product-outcome-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Revinate listed Product Outcome Manager (Product). Public opening signals roadmap, adoption, or market-research priorities.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Z1 Tech",
-      "role": "Director/Vice President, App-Install Campaigns",
-      "track": "Operations",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/z1-tech-director-vice-president-app-install-campaigns?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Z1 Tech listed Director/Vice President, App-Install Campaigns (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Mercury",
-      "role": "Senior Engineering Manager - Mobile",
-      "track": "Engineering & AI",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-engineering-manager-mobile?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Mercury listed Senior Engineering Manager - Mobile (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Mercury",
-      "role": "Senior Engineering Manager - GTM",
-      "track": "Engineering & AI",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-engineering-manager-gtm?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Mercury listed Senior Engineering Manager - GTM (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Carrot",
-      "role": "Software Engineer",
-      "track": "Engineering & AI",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Carrot listed Software Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Upstart",
-      "role": "Senior Engineering Manager - Machine Learning Data Enablement",
-      "track": "Engineering & AI",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-engineering-manager-machine-learning-data-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Upstart listed Senior Engineering Manager - Machine Learning Data Enablement (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Bounteous",
-      "role": "AEM Front End Architect",
-      "track": "Engineering & AI",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/bounteous-aem-front-end-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Bounteous listed AEM Front End Architect (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Revinate",
-      "role": "Director, Strategic Finance (FP&A)",
-      "track": "Operations",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/revinate-director-strategic-finance-fp-a?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Revinate listed Director, Strategic Finance (FP&A) (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Accora",
-      "role": "Senior DevSecOps Engineer - DLA DeVSecOps",
-      "track": "Engineering & AI",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/accora-senior-devsecops-engineer-dla-devsecops?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Accora listed Senior DevSecOps Engineer - DLA DeVSecOps (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Zact Inc.",
-      "role": "Project Manager - Software Development (Fintech)",
-      "track": "Operations",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/zact-inc-project-manager-software-development-fintech?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Zact Inc. listed Project Manager - Software Development (Fintech) (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Zact Inc.",
-      "role": "Cloud DevOps & SRE Engineer",
-      "track": "Engineering & AI",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Zact Inc. listed Cloud DevOps & SRE Engineer (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Anovia",
-      "role": "Process Trainer ( Service Desk)",
-      "track": "Operations",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/anovia-process-trainer-service-desk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Anovia listed Process Trainer ( Service Desk) (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "VetsEZ",
-      "role": "Senior Backend Engineer (Remote Opportunity)",
-      "track": "Engineering & AI",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/vetsez-senior-backend-engineer-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "VetsEZ listed Senior Backend Engineer (Remote Opportunity) (Engineering & AI). Public posting indicates technical team expansion and infrastructure work.",
-      "source": "We Work Remotely"
-    },
-    {
-      "detected": "2027-01-01",
-      "company": "Ruvixx",
-      "role": "SEA - Engagement Specialist – Compliance & Software Anti-Piracy Initiatives",
-      "track": "Operations",
-      "tags": "Full-Stack Programming",
-      "url": "https://weworkremotely.com/remote-jobs/ruvixx-sea-engagement-specialist-compliance-software-anti-piracy-initiatives?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "briefing_note": "Ruvixx listed SEA - Engagement Specialist – Compliance & Software Anti-Piracy Initiatives (Operations). Public role reflects workflow, reporting, or regional operational investment.",
-      "source": "We Work Remotely"
+      "briefing_note": "Revelation Pharma listed Vice President of Engineering (Engineering & AI). Public posting indicates technical team expansion and infrastructure work."
     }
   ]
 }
