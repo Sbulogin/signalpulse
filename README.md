@@ -32,7 +32,7 @@ Set these for Production and Preview, then redeploy. Use live Paddle credentials
 
 - `SUPABASE_URL`
 - `SUPABASE_PUBLISHABLE_KEY`
-- `SUPABASE_SERVICE_ROLE_KEY` (server-side only)
+- `SUPABASE_SECRET_KEY` (`sb_secret_...`; server-side only)
 - `PADDLE_CLIENT_TOKEN` (client-side Paddle token)
 - `PADDLE_ENVIRONMENT` (`production` for live; `sandbox` for preview/testing)
 - `PADDLE_PRICE_ID` (existing monthly price: `pri_01mawp62ghtr9wkzg9kxtyr4gp`)
@@ -47,9 +47,9 @@ Never commit secret values or paste them into source files.
 Add these repository Actions secrets:
 
 - `SUPABASE_URL`
-- `SUPABASE_SERVICE_ROLE_KEY`
+- `SUPABASE_SECRET_KEY`
 
-The daily feed workflow requires both and will fail closed if either is missing.
+The daily feed workflow requires both and will fail closed if either is missing. Use the new Supabase secret key (`sb_secret_...`) where available; the code retains a fallback for the legacy service-role variable name.
 
 ### Paddle
 
