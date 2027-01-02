@@ -66,10 +66,9 @@ async function handler(req, res) {
       updated_at: new Date().toISOString()
     };
 
-    await dbRequest("subscriptions?on_conflict=subscription_id", {
+    await dbRequest("rpc/apply_paddle_subscription", {
       method: "POST",
-      headers: { Prefer: "resolution=merge-duplicates,return=minimal" },
-      body: row
+      body: { p_subscription: row }
     });
     await dbRequest("paddle_webhook_events", {
       method: "POST",
