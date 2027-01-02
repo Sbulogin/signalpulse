@@ -19,6 +19,7 @@ create index if not exists briefings_track_idx on public.briefings (track);
 
 create table if not exists public.subscriptions (
   subscription_id text primary key,
+  paddle_environment text not null default 'production' check (paddle_environment in ('production', 'sandbox')),
   user_id uuid not null references auth.users(id) on delete cascade,
   customer_id text,
   status text not null,
@@ -31,7 +32,7 @@ create table if not exists public.subscriptions (
   updated_at timestamptz not null default now()
 );
 
-create index if not exists subscriptions_user_status_idx on public.subscriptions (user_id, status, updated_at desc);
+create index if not exists subscriptions_user_status_idx on public.subscriptions (user_id, paddle_environment, status, updated_at desc);
 create index if not exists subscriptions_customer_idx on public.subscriptions (customer_id);
 
 create table if not exists public.paddle_webhook_events (
@@ -91,10 +92,11 @@ set search_path = public
 as $$
 begin
   insert into public.subscriptions (
-    subscription_id, user_id, customer_id, status, price_id, product_id,
+    subscription_id, paddle_environment, user_id, customer_id, status, price_id, product_id,
     current_period_end, scheduled_change, last_event_at, updated_at
   ) values (
     p_subscription->>'subscription_id',
+    coalesce(p_subscription->>'paddle_environment', 'production'),
     (p_subscription->>'user_id')::uuid,
     p_subscription->>'customer_id',
     p_subscription->>'status',
@@ -106,6 +108,7 @@ begin
     coalesce(nullif(p_subscription->>'updated_at', '')::timestamptz, now())
   )
   on conflict (subscription_id) do update set
+    paddle_environment = excluded.paddle_environment,
     user_id = excluded.user_id,
     customer_id = excluded.customer_id,
     status = excluded.status,
