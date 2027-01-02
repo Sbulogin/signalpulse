@@ -12,7 +12,7 @@ test("accepts a valid Paddle signature", () => {
 test("rejects an invalid or stale Paddle signature", () => {
   const raw = '{"event_id":"evt_123"}', secret = "test-secret", ts = 1800000000;
   const h1 = crypto.createHmac("sha256", secret).update(ts + ":" + raw).digest("hex");
-  assert.equal(verifyPaddleSignature(raw, "ts=" + ts + ";h1=" + h1, secret, ts + 301), false);
+  assert.equal(verifyPaddleSignature(raw, "ts=" + ts + ";h1=" + h1, secret, ts + 6), false);
   assert.equal(verifyPaddleSignature(raw, "ts=" + ts + ";h1=" + "0".repeat(64), secret, ts), false);
 });
 
