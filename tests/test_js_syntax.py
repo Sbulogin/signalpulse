@@ -24,7 +24,7 @@ class JavaScriptSyntaxTests(unittest.TestCase):
     def test_inline_page_scripts(self):
         for relative in ("index.html", "public/index.html", "portal-sp9482x.html", "public/portal-sp9482x.html"):
             html = (ROOT / relative).read_text(encoding="utf-8")
-            scripts = re.findall(r"<script(?:\\s[^>]*)?>([\\s\\S]*?)</script>", html, flags=re.I)
+            scripts = re.findall("<script[^>]*>(.*?)</script>", html, flags=re.I | re.S)
             inline = [script for script in scripts if script.strip()]
             self.assertTrue(inline, f"No inline script found in {relative}")
             for index, script in enumerate(inline):
