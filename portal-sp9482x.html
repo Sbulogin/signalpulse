@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#020617">
+  <title>Subscriber Portal — SignalPulse.b2b</title>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    :root{color-scheme:dark}body{background:#020617;color:#f1f5f9}
+    .glass{background:rgba(15,23,42,.82);border:1px solid rgba(148,163,184,.16);box-shadow:0 18px 55px rgba(0,0,0,.22);backdrop-filter:blur(14px)}
+    .pill[aria-pressed="true"]{background:#34d399;color:#020617;border-color:#34d399}
+    .focus-ring:focus-visible{outline:2px solid #34d399;outline-offset:3px}
+  </style>
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100 antialiased">
+<header class="border-b border-slate-800 bg-slate-950/90">
+  <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-5 sm:px-8">
+    <a href="/" class="focus-ring rounded-lg text-lg font-semibold tracking-tight">SignalPulse<span class="text-emerald-400">.b2b</span></a>
+    <a href="/#pricing" class="focus-ring rounded-full border border-slate-700 px-4 py-2 text-sm text-slate-300">Subscription</a>
+  </div>
+</header>
+<main class="mx-auto max-w-7xl px-5 py-10 sm:px-8 sm:py-14">
+  <section id="loading" class="mx-auto max-w-xl py-16 text-center"><p class="text-slate-400">Connecting securely to SignalPulse…</p></section>
+  <section id="auth-panel" class="glass mx-auto hidden max-w-xl rounded-3xl p-8 sm:p-10">
+    <p class="text-xs font-semibold uppercase tracking-[.2em] text-emerald-400">Subscriber account</p>
+    <h1 class="mt-3 text-3xl font-semibold">Sign in to SignalPulse</h1>
+    <p class="mt-4 leading-7 text-slate-400">Enter your email address and we'll send you a secure sign-in link. You can use the same link-based sign-in to create your account.</p>
+    <form id="login-form" class="mt-7">
+      <label for="email" class="mb-2 block text-sm text-slate-300">Email address</label>
+      <input id="email" type="email" autocomplete="email" required class="focus-ring w-full rounded-xl border border-slate-700 bg-slate-900 px-4 py-3 text-white" placeholder="you@company.com">
+      <button id="login-button" class="mt-4 w-full rounded-xl bg-emerald-400 px-5 py-3.5 font-semibold text-slate-950 disabled:opacity-50" type="submit">Email me a secure sign-in link</button>
+    </form>
+    <p id="auth-message" class="mt-4 text-sm text-slate-400" role="status" aria-live="polite"></p>
+  </section>
+
+  <section id="paywall" class="glass mx-auto hidden max-w-xl rounded-3xl p-8 text-center sm:p-10">
+    <p class="text-xs font-semibold uppercase tracking-[.2em] text-emerald-400">Account verified</p>
+    <h1 class="mt-3 text-3xl font-semibold">Subscriber access required</h1>
+    <p class="mt-4 leading-7 text-slate-400">Your account is signed in, but we haven't verified an active SignalPulse subscription for it yet.</p>
+    <button id="subscribe-button" class="mt-7 w-full rounded-xl bg-emerald-400 px-5 py-4 font-semibold text-slate-950">Subscribe for $49/month</button>
+    <p id="paywall-message" class="mt-4 text-sm text-slate-400" role="status" aria-live="polite"></p>
+    <button id="signout-paywall" class="mt-5 text-sm text-slate-400 underline">Sign out</button>
+  </section>
+
+  <section id="feed-view" class="hidden">
+    <div class="flex flex-col gap-5 border-b border-slate-800 pb-8 md:flex-row md:items-end md:justify-between">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[.22em] text-emerald-400">Verified subscriber access</p>
+        <h1 class="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Public account &amp; market signals</h1>
+        <p class="mt-3 max-w-2xl leading-7 text-slate-400">Search public hiring signals, explore four research tracks and open the original source for context.</p>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <button id="manage-button" class="rounded-xl border border-emerald-400/40 px-4 py-3 text-sm font-semibold text-emerald-300">Manage subscription</button>
+        <button id="signout-button" class="rounded-xl border border-slate-700 px-4 py-3 text-sm text-slate-300">Sign out</button>
+        <button id="csv-button" class="rounded-xl bg-emerald-400 px-4 py-3 text-sm font-semibold text-slate-950">Download CSV</button>
+      </div>
+    </div>
+    <div class="mt-7 grid gap-3 sm:grid-cols-[1fr_auto]">
+      <label class="block"><span class="sr-only">Search briefings</span><input id="search-input" type="search" autocomplete="off" placeholder="Search company, role, note or source..." class="focus-ring w-full rounded-xl border border-slate-700 bg-slate-900 px-4 py-3 text-sm text-slate-100 placeholder:text-slate-500"></label>
+      <div id="feed-summary" class="flex items-center text-sm text-slate-500" aria-live="polite"></div>
+    </div>
+    <div class="mt-5 flex flex-wrap gap-2" id="filter-pills" aria-label="Filter by briefing track">
+      <button type="button" class="pill rounded-full border border-slate-700 px-4 py-2 text-sm text-slate-300" data-track="All" aria-pressed="true">All</button>
+      <button type="button" class="pill rounded-full border border-slate-700 px-4 py-2 text-sm text-slate-300" data-track="Engineering &amp; AI" aria-pressed="false">Engineering &amp; AI</button>
+      <button type="button" class="pill rounded-full border border-slate-700 px-4 py-2 text-sm text-slate-300" data-track="Design &amp; Creative" aria-pressed="false">Design &amp; Creative</button>
+      <button type="button" class="pill rounded-full border border-slate-700 px-4 py-2 text-sm text-slate-300" data-track="Operations" aria-pressed="false">Operations</button>
+      <button type="button" class="pill rounded-full border border-slate-700 px-4 py-2 text-sm text-slate-300" data-track="Product" aria-pressed="false">Product</button>
+    </div>
+    <div id="feed-error" class="mt-8 hidden rounded-2xl border border-amber-500/30 bg-amber-500/5 p-5 text-sm text-amber-200" role="alert"></div>
+    <div id="feed-cards" class="mt-7 grid gap-4 md:grid-cols-2"></div>
+    <p id="empty-state" class="mt-10 hidden rounded-2xl border border-slate-800 bg-slate-900/50 p-8 text-center text-slate-400">No briefings match your search.</p>
+  </section>
+</main>
+<footer class="mt-10 border-t border-slate-800 px-5 py-7 text-center text-xs text-slate-500">
+  <p>Public-source hiring and market research only. Hiring signals are not proof of purchasing intent.</p>
+  <p class="mt-2"><a class="text-emerald-300 underline" href="mailto:support.signalpulseb2b@gmail.com">support.signalpulseb2b@gmail.com</a> · <a class="underline" href="/terms.html">Terms</a> · <a class="underline" href="/privacy.html">Privacy</a> · <a class="underline" href="/refund.html">Refund</a></p>
+</footer>
+<script>
+(function(){
+  "use strict";
+  var config, supabaseClient, currentUser, allItems=[], activeTrack="All", paddleReady=false;
+  var el=function(id){return document.getElementById(id);};
+  var show=function(id){el(id).classList.remove("hidden");};
+  var hide=function(id){el(id).classList.add("hidden");};
+  var message=function(id,text){el(id).textContent=text||"";};
+  function showOnly(id){
+    ["loading","auth-panel","paywall","feed-view"].forEach(function(key){hide(key);});
+    show(id);
+  }
+  function escapeHTML(value){
+    return String(value==null?"":value).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});
+  }
+  async function api(path, options){
+    options=options||{};
+    var headers=Object.assign({"Content-Type":"application/json"},options.headers||{});
+    if(currentUser && currentUser.access_token) headers.Authorization="Bearer "+currentUser.access_token;
+    var response=await fetch(path,Object.assign({},options,{headers:headers,cache:"no-store"}));
+    var payload=await response.json().catch(function(){return {};});
+    if(!response.ok){var error=new Error(payload.error||"Request failed ("+response.status+")");error.status=response.status;throw error;}
+    return payload;
+  }
+  async function refreshFeed(){
+    try{
+      var payload=await api("/api/feed");
+      allItems=Array.isArray(payload.items)?payload.items:[];
+      showOnly("feed-view"); render();
+    }catch(error){
+      if(error.status===403){showOnly("paywall");return;}
+      if(error.status===401){currentUser=null;showOnly("auth-panel");message("auth-message","Your sign-in session expired. Please sign in again.");return;}
+      showOnly("feed-view");message("feed-error",error.message||"The briefing feed could not be loaded.");show("feed-error");
+    }
+  }
+  function render(){
+    var query=el("search-input").value.trim().toLocaleLowerCase();
+    var filtered=allItems.filter(function(item){
+      var trackMatch=activeTrack==="All"||item.track===activeTrack;
+      var haystack=[item.company,item.role,item.briefing_note,item.tags,item.source,item.track].join(" ").toLocaleLowerCase();
+      return trackMatch&&(!query||haystack.indexOf(query)!==-1);
+    });
+    el("feed-summary").textContent=filtered.length+" of "+allItems.length+" briefings";
+    el("feed-cards").innerHTML=filtered.map(function(item){
+      var url="";
+      try{var parsed=new URL(item.url);if(parsed.protocol==="https:")url=parsed.href;}catch(e){}
+      var link=url?'<a class="mt-4 inline-flex text-sm font-medium text-emerald-300 underline" href="'+escapeHTML(url)+'" target="_blank" rel="noopener noreferrer">Open original listing ↗</a>':'';
+      return '<article class="glass rounded-2xl p-5 sm:p-6"><div class="flex flex-wrap items-center justify-between gap-3"><span class="rounded-full border border-emerald-400/25 bg-emerald-400/10 px-3 py-1 text-xs text-emerald-300">'+escapeHTML(item.track)+'</span><time class="text-xs text-slate-500">'+escapeHTML(item.detected)+'</time></div><h2 class="mt-4 text-xl font-semibold text-white">'+escapeHTML(item.company)+'</h2><p class="mt-1 text-sm font-medium text-slate-300">'+escapeHTML(item.role)+'</p><p class="mt-4 text-sm leading-7 text-slate-400">'+escapeHTML(item.briefing_note)+'</p><div class="mt-4 inline-flex rounded-lg border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs text-slate-300">Source: '+escapeHTML(item.source)+'</div>'+link+'</article>';
+    }).join("");
+    el("empty-state").classList.toggle("hidden",filtered.length!==0);
+  }
+  function downloadCSV(){
+    var fields=["detected","source","company","role","track","tags","url","briefing_note"];
+    function cell(value){return '"'+String(value==null?"":value).replace(/"/g,'""')+'"';}
+    var rows=[fields.join(",")].concat(allItems.map(function(item){return fields.map(function(key){return cell(item[key]);}).join(",");}));
+    var blob=new Blob(["\uFEFF"+rows.join("\r\n")],{type:"text/csv;charset=utf-8;"});
+    var url=URL.createObjectURL(blob),a=document.createElement("a");
+    a.href=url;a.download="signalpulse-briefings.csv";document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
+  }
+  async function openCheckout(){
+    try{
+      if(!currentUser)throw new Error("Sign in before subscribing.");
+      if(!paddleReady)throw new Error("Secure checkout is not available yet. Please try again shortly.");
+      message("paywall-message","Opening secure Paddle checkout…");
+      var context=await api("/api/checkout-context",{method:"POST",body:"{}"});
+      window.Paddle.Checkout.open({
+        items:[{priceId:config.paddlePriceId,quantity:1}],
+        customer:{email:currentUser.user.email},
+        customData:context.customData,
+        settings:{displayMode:"overlay",theme:"dark",locale:"en"}
+      });
+    }catch(error){message("paywall-message",error.message);}
+  }
+  async function pollForAccess(attempt){
+    try{await refreshFeed();if(!el("feed-view").classList.contains("hidden"))return;}catch(e){}
+    if(attempt<8)setTimeout(function(){pollForAccess(attempt+1);},2000);
+    else message("paywall-message","Payment confirmation can take a short time. Refresh this page in a moment; access is granted only after Paddle confirms the subscription.");
+  }
+  async function init(){
+    try{
+      config=await fetch("/api/config",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("SignalPulse setup is not complete yet.");return r.json();});
+      if(!window.supabase||!window.supabase.createClient)throw new Error("The secure sign-in service did not load.");
+      supabaseClient=window.supabase.createClient(config.supabaseUrl,config.supabasePublishableKey,{
+        auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}
+      });
+      if(window.Paddle&&config.paddleClientToken){
+        window.Paddle.Initialize({token:config.paddleClientToken,eventCallback:function(data){
+          if(data&&data.name==="checkout.completed"){message("paywall-message","Payment received. Verifying your subscription…");pollForAccess(0);}
+        }});
+        paddleReady=true;
+      }
+      var result=await supabaseClient.auth.getSession();
+      currentUser=result.data.session;
+      if(currentUser){await refreshFeed();}else{showOnly("auth-panel");}
+      supabaseClient.auth.onAuthStateChange(function(event,session){
+        currentUser=session;
+        if(session&&event!=="INITIAL_SESSION")refreshFeed();
+        if(!session&&event==="SIGNED_OUT")showOnly("auth-panel");
+      });
+    }catch(error){showOnly("auth-panel");message("auth-message",error.message);}
+  }
+  el("login-form").addEventListener("submit",async function(event){
+    event.preventDefault();
+    var email=el("email").value.trim();
+    el("login-button").disabled=true;message("auth-message","Sending your secure sign-in link…");
+    try{
+      var result=await supabaseClient.auth.signInWithOtp({email:email,options:{emailRedirectTo:window.location.origin+"/portal-sp9482x.html"}});
+      if(result.error)throw result.error;
+      message("auth-message","Check your email for the sign-in link. Open it on this device to continue.");
+    }catch(error){message("auth-message",error.message||"Could not send the sign-in link.");}
+    finally{el("login-button").disabled=false;}
+  });
+  el("subscribe-button").addEventListener("click",openCheckout);
+  el("signout-paywall").addEventListener("click",function(){supabaseClient.auth.signOut();});
+  el("signout-button").addEventListener("click",function(){supabaseClient.auth.signOut();});
+  el("manage-button").addEventListener("click",async function(){
+    try{var result=await api("/api/customer-portal",{method:"POST",body:"{}"});window.location.assign(result.url);}
+    catch(error){message("feed-error",error.message);show("feed-error");}
+  });
+  el("csv-button").addEventListener("click",downloadCSV);
+  el("search-input").addEventListener("input",render);
+  el("filter-pills").addEventListener("click",function(event){
+    var button=event.target.closest("button[data-track]");if(!button)return;
+    activeTrack=button.getAttribute("data-track");
+    Array.prototype.forEach.call(el("filter-pills").querySelectorAll("button"),function(pill){pill.setAttribute("aria-pressed",pill===button?"true":"false");});
+    render();
+  });
+  init();
+})();
+</script>
+</body>
+</html>
