@@ -165,6 +165,7 @@
         auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}
       });
       if(window.Paddle&&config.paddleClientToken){
+        if(config.paddleEnvironment==="sandbox"&&window.Paddle.Environment)window.Paddle.Environment.set("sandbox");
         window.Paddle.Initialize({token:config.paddleClientToken,eventCallback:function(data){
           if(data&&data.name==="checkout.completed"){message("paywall-message","Payment received. Verifying your subscription…");pollForAccess(0);}
         }});
