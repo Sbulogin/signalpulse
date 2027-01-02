@@ -8,6 +8,7 @@ module.exports = function handler(req, res) {
     supabaseServiceRoleKey: Boolean(process.env.SUPABASE_SERVICE_ROLE_KEY),
     paddleClientToken: Boolean(process.env.PADDLE_CLIENT_TOKEN),
     paddlePriceId: Boolean(process.env.PADDLE_PRICE_ID),
+    paddleEnvironment: !process.env.PADDLE_ENVIRONMENT || ["production", "sandbox"].includes(process.env.PADDLE_ENVIRONMENT),
     paddleApiKey: Boolean(process.env.PADDLE_API_KEY),
     paddleWebhookSecret: Boolean(process.env.PADDLE_WEBHOOK_SECRET),
     checkoutSigningSecret: Boolean(process.env.CHECKOUT_SIGNING_SECRET)
